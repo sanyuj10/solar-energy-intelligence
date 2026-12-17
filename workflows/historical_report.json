@@ -1,0 +1,108 @@
+{
+  "name": "Solar historical performance report",
+  "nodes": [
+    {
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "parameters": {},
+      "id": "solar-report-0",
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Daily Schedule",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "days",
+              "triggerAtHour": 9
+            }
+          ]
+        }
+      },
+      "id": "solar-report-1",
+      "position": [
+        0,
+        170
+      ]
+    },
+    {
+      "name": "Get historical report",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "parameters": {
+        "url": "http://dashboard:8000/api/report?replay=true",
+        "options": {
+          "timeout": 30000
+        }
+      },
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 2000,
+      "id": "solar-report-2",
+      "position": [
+        270,
+        0
+      ]
+    },
+    {
+      "name": "Format report",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "parameters": {
+        "jsCode": "const report = $input.first().json;\nreturn [{ json: { date: report.daily[0]?.date, provenance: report.provenance, ...report.metrics, alerts: report.alerts } }];"
+      },
+      "id": "solar-report-3",
+      "position": [
+        540,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Manual Trigger": {
+      "main": [
+        [
+          {
+            "node": "Get historical report",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Daily Schedule": {
+      "main": [
+        [
+          {
+            "node": "Get historical report",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Get historical report": {
+      "main": [
+        [
+          {
+            "node": "Format report",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Kolkata"
+  }
+}

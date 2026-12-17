@@ -1,0 +1,5 @@
+raw_table,clean_table,raw_rows,exact_duplicates,conflicting_key_rows,invalid_rows,clean_rows
+inverters,dim_inverter,18,0,0,0,18
+weather_hourly,weather_hourly,26386,70,0,30,26286
+generation_hourly,fact_generation,158396,500,46,334,157516
+maintenance_events,fact_maintenance,185,8,0,0,177

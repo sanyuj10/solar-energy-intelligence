@@ -1,0 +1,881 @@
+inverter_id,timestamp,dc_energy_kwh,ac_energy_kwh,status,rejection_reason,plant_id,rated_capacity_kw
+P01-I01,2024-01-30 12:00:00,55.562,54.335,Running,Exact duplicate,,
+P02-I06,2024-11-21 17:00:00,37.839,35.904,Running,Exact duplicate,,
+P02-I01,2025-12-13 15:00:00,42.997,41.105,Running,Exact duplicate,,
+P01-I03,2024-06-27 13:00:00,63.262,60.483,Running,Exact duplicate,,
+P02-I01,2025-09-22 06:00:00,6.87,6.591,Running,Exact duplicate,,
+P02-I02,2025-03-28 17:00:00,34.746,33.664,Running,Exact duplicate,,
+P01-I06,2024-09-13 06:00:00,8.674,8.342,Running,Exact duplicate,,
+P01-I06,2025-03-13 17:00:00,22.592,21.891,Running,Exact duplicate,,
+P02-I03,2025-03-13 09:00:00,68.442,65.628,Running,Exact duplicate,,
+P03-I06,2024-02-15 16:00:00,36.783,35.251,Running,Exact duplicate,,
+P02-I02,2025-04-21 13:00:00,74.245,71.473,Running,Exact duplicate,,
+P02-I06,2024-06-06 08:00:00,30.884,30.115,Running,Exact duplicate,,
+P01-I03,2025-05-03 12:00:00,72.98,69.561,Running,Exact duplicate,,
+P01-I05,2024-08-22 10:00:00,45.183,44.165,Running,Exact duplicate,,
+P03-I04,2024-05-09 15:00:00,40.344,39.032,Running,Exact duplicate,,
+P01-I04,2025-10-22 15:00:00,59.262,56.193,Running,Exact duplicate,,
+P03-I04,2024-12-03 07:00:00,28.027,27.391,Running,Exact duplicate,,
+P01-I02,2024-08-07 09:00:00,34.32,32.964,Running,Exact duplicate,,
+P01-I01,2024-08-13 14:00:00,36.18,34.455,Running,Exact duplicate,,
+P02-I04,2025-08-11 16:00:00,24.485,23.375,Running,Exact duplicate,,
+P03-I05,2025-08-09 10:00:00,48.174,46.574,Running,Exact duplicate,,
+P03-I01,2024-02-10 10:00:00,47.92,45.603,Running,Exact duplicate,,
+P01-I02,2024-12-26 15:00:00,62.105,59.819,Running,Exact duplicate,,
+P03-I06,2025-07-24 07:00:00,26.513,25.797,Running,Exact duplicate,,
+P02-I02,2024-11-18 07:00:00,25.915,24.763,Running,Exact duplicate,,
+P01-I06,2025-04-08 12:00:00,65.276,62.479,Running,Exact duplicate,,
+P03-I02,2025-09-19 11:00:00,54.174,52.431,Running,Exact duplicate,,
+P02-I01,2025-12-01 12:00:00,56.551,54.319,Running,Exact duplicate,,
+P03-I01,2024-08-29 07:00:00,15.826,15.304,Running,Exact duplicate,,
+P01-I01,2024-04-06 07:00:00,24.34,23.197,Running,Exact duplicate,,
+P01-I01,2025-05-07 06:00:00,6.64,6.357,Running,Exact duplicate,,
+P03-I02,2025-10-12 17:00:00,26.16,25.351,Running,Exact duplicate,,
+P02-I02,2025-11-27 10:00:00,74.054,70.633,Running,Exact duplicate,,
+P03-I04,2024-09-10 12:00:00,50.487,48.349,Running,Exact duplicate,,
+P01-I04,2024-07-25 17:00:00,16.501,15.988,Running,Exact duplicate,,
+P03-I01,2025-03-29 15:00:00,53.305,50.972,Running,Exact duplicate,,
+P02-I05,2025-10-30 06:00:00,9.758,9.418,Running,Exact duplicate,,
+P02-I05,2025-10-05 14:00:00,61.815,58.979,Running,Exact duplicate,,
+P02-I05,2025-07-25 06:00:00,6.892,6.588,Running,Exact duplicate,,
+P03-I02,2024-06-01 09:00:00,33.165,32.185,Running,Exact duplicate,,
+P02-I05,2025-09-30 14:00:00,54.635,52.809,Running,Exact duplicate,,
+P02-I01,2025-05-22 17:00:00,18.516,17.602,Running,Exact duplicate,,
+P02-I01,2025-10-09 11:00:00,55.82,53.28,Running,Exact duplicate,,
+P03-I02,2024-01-28 08:00:00,33.298,32.378,Running,Exact duplicate,,
+P03-I01,2025-12-21 08:00:00,37.01,36.105,Running,Exact duplicate,,
+P01-I06,2025-09-11 14:00:00,49.893,47.842,Running,Exact duplicate,,
+P01-I06,2024-02-06 16:00:00,48.093,45.598,Running,Exact duplicate,,
+P02-I06,2024-08-06 06:00:00,7.982,7.604,Running,Exact duplicate,,
+P02-I02,2024-01-28 06:00:00,11.776,11.511,Running,Exact duplicate,,
+P01-I05,2024-03-19 06:00:00,9.192,8.784,Running,Exact duplicate,,
+P02-I03,2024-07-28 10:00:00,48.995,47.036,Running,Exact duplicate,,
+P01-I04,2024-08-02 06:00:00,6.421,6.204,Running,Exact duplicate,,
+P03-I05,2024-03-15 14:00:00,61.397,58.398,Running,Exact duplicate,,
+P03-I02,2025-08-02 08:00:00,34.108,32.402,Running,Exact duplicate,,
+P03-I06,2024-09-29 12:00:00,58.309,56.029,Running,Exact duplicate,,
+P01-I04,2025-09-26 09:00:00,30.05,29.354,Running,Exact duplicate,,
+P01-I01,2025-09-06 10:00:00,59.97,58.117,Running,Exact duplicate,,
+P02-I05,2025-06-15 11:00:00,53.441,50.909,Running,Exact duplicate,,
+P03-I04,2025-05-22 11:00:00,62.355,59.315,Running,Exact duplicate,,
+P02-I05,2024-10-29 13:00:00,68.443,65.258,Running,Exact duplicate,,
+P01-I02,2024-01-27 16:00:00,30.684,29.304,Running,Exact duplicate,,
+P03-I03,2025-06-08 14:00:00,51.896,49.779,Running,Exact duplicate,,
+P01-I06,2025-01-26 06:00:00,10.873,10.399,Running,Exact duplicate,,
+P03-I03,2024-12-11 16:00:00,48.51,47.282,Running,Exact duplicate,,
+P02-I05,2025-07-26 09:00:00,46.796,45.162,Running,Exact duplicate,,
+P02-I05,2025-09-30 08:00:00,30.014,28.877,Running,Exact duplicate,,
+P01-I04,2025-07-04 12:00:00,51.156,48.56,Running,Exact duplicate,,
+P01-I04,2025-12-04 11:00:00,64.621,62.094,Running,Exact duplicate,,
+P03-I05,2024-01-10 14:00:00,51.645,49.38,Running,Exact duplicate,,
+P02-I01,2024-09-07 16:00:00,36.682,35.485,Running,Exact duplicate,,
+P02-I02,2024-09-10 13:00:00,58.76,55.734,Running,Exact duplicate,,
+P01-I06,2025-05-06 08:00:00,29.452,28.471,Running,Exact duplicate,,
+P01-I02,2025-04-24 17:00:00,28.048,26.702,Running,Exact duplicate,,
+P02-I04,2024-12-18 13:00:00,72.698,69.115,Running,Exact duplicate,,
+P01-I05,2025-09-18 14:00:00,43.785,42.405,Running,Exact duplicate,,
+P01-I05,2024-12-13 07:00:00,19.801,18.869,Running,Exact duplicate,,
+P03-I06,2024-05-07 07:00:00,26.247,25.367,Running,Exact duplicate,,
+P02-I04,2024-10-02 11:00:00,54.711,53.055,Running,Exact duplicate,,
+P03-I04,2024-06-27 17:00:00,22.135,21.096,Running,Exact duplicate,,
+P03-I06,2025-09-20 08:00:00,25.853,24.777,Running,Exact duplicate,,
+P03-I03,2024-10-06 12:00:00,56.318,54.793,Running,Exact duplicate,,
+P02-I06,2025-05-26 10:00:00,80.977,78.033,Running,Exact duplicate,,
+P01-I03,2024-05-15 06:00:00,10.367,10.028,Running,Exact duplicate,,
+P02-I03,2024-02-12 06:00:00,13.074,12.436,Running,Exact duplicate,,
+P01-I04,2024-08-07 09:00:00,28.599,27.218,Running,Exact duplicate,,
+P03-I02,2024-07-04 17:00:00,21.89,21.317,Running,Exact duplicate,,
+P02-I05,2024-01-05 06:00:00,7.705,7.465,Running,Exact duplicate,,
+P03-I06,2025-10-13 14:00:00,54.721,52.091,Running,Exact duplicate,,
+P01-I02,2024-11-23 15:00:00,53.081,50.619,Running,Exact duplicate,,
+P03-I04,2025-09-30 17:00:00,15.082,14.514,Running,Exact duplicate,,
+P03-I01,2024-08-10 06:00:00,6.296,6.055,Running,Exact duplicate,,
+P03-I02,2024-10-14 06:00:00,10.691,10.404,Running,Exact duplicate,,
+P02-I06,2025-01-01 11:00:00,93.043,89.942,Running,Exact duplicate,,
+P01-I02,2024-02-18 16:00:00,22.363,21.667,Derated,Exact duplicate,,
+P03-I06,2024-01-05 16:00:00,34.686,33.843,Running,Exact duplicate,,
+P02-I02,2025-11-29 08:00:00,41.649,40.431,Running,Exact duplicate,,
+P02-I03,2024-06-01 08:00:00,26.561,25.795,Running,Exact duplicate,,
+P03-I02,2025-12-12 12:00:00,83.057,78.882,Running,Exact duplicate,,
+P01-I04,2024-06-13 14:00:00,44.127,41.901,Running,Exact duplicate,,
+P03-I06,2024-09-14 06:00:00,5.48,5.327,Running,Exact duplicate,,
+P03-I01,2025-05-23 08:00:00,36.895,35.499,Running,Exact duplicate,,
+P03-I01,2024-09-11 12:00:00,47.026,45.305,Running,Exact duplicate,,
+P02-I04,2024-09-24 08:00:00,24.297,23.666,Running,Exact duplicate,,
+P01-I03,2024-06-13 10:00:00,46.627,45.318,Running,Exact duplicate,,
+P02-I06,2025-01-20 16:00:00,47.922,45.577,Running,Exact duplicate,,
+P01-I02,2024-02-10 13:00:00,0.0,0.0,Offline,Exact duplicate,,
+P01-I05,2024-02-04 11:00:00,76.443,73.969,Running,Exact duplicate,,
+P01-I01,2024-09-06 16:00:00,36.019,34.467,Running,Exact duplicate,,
+P03-I03,2025-11-11 10:00:00,69.408,66.8,Running,Exact duplicate,,
+P03-I01,2024-04-18 14:00:00,47.881,46.611,Running,Exact duplicate,,
+BAD-ID,2025-01-14 17:00:00,29.6,28.113,Running,Exact duplicate,,
+P03-I01,2024-07-31 13:00:00,58.958,57.577,Running,Exact duplicate,,
+P03-I01,2025-07-09 12:00:00,45.567,44.044,Running,Exact duplicate,,
+P02-I05,2025-06-15 09:00:00,37.012,35.528,Running,Exact duplicate,,
+P03-I06,2025-02-05 13:00:00,80.331,76.179,Running,Exact duplicate,,
+P01-I06,2025-06-23 13:00:00,43.825,42.594,Running,Exact duplicate,,
+P01-I06,2024-11-18 17:00:00,33.657,31.979,Running,Exact duplicate,,
+P01-I04,2024-07-29 17:00:00,15.82,15.134,Running,Exact duplicate,,
+P03-I04,2024-02-12 17:00:00,20.479,19.952,Running,Exact duplicate,,
+P01-I05,2025-12-29 13:00:00,72.077,68.454,Running,Exact duplicate,,
+P02-I05,2025-07-31 08:00:00,30.402,29.06,Running,Exact duplicate,,
+P03-I01,2024-10-21 09:00:00,51.333,49.336,Running,Exact duplicate,,
+P02-I03,2024-11-04 13:00:00,74.272,71.003,Running,Exact duplicate,,
+P01-I03,2024-01-11 13:00:00,67.096,64.372,Running,Exact duplicate,,
+P02-I03,2024-01-29 10:00:00,70.289,67.292,Running,Exact duplicate,,
+P02-I01,2025-10-12 09:00:00,48.955,47.602,Running,Exact duplicate,,
+P02-I05,2024-09-10 11:00:00,56.22,54.601,Running,Exact duplicate,,
+P03-I05,2025-07-04 09:00:00,40.622,39.279,Running,Exact duplicate,,
+P02-I03,2025-01-30 17:00:00,39.45,37.828,Running,Exact duplicate,,
+P01-I05,2025-12-24 10:00:00,59.406,57.821,Running,Exact duplicate,,
+P01-I05,2024-06-18 14:00:00,50.163,48.349,Running,Exact duplicate,,
+P01-I01,2025-04-15 12:00:00,60.05,58.204,Running,Exact duplicate,,
+P01-I06,2024-08-03 09:00:00,44.723,43.391,Running,Exact duplicate,,
+P03-I04,2024-01-05 16:00:00,34.457,32.808,Running,Exact duplicate,,
+P03-I01,2024-12-03 14:00:00,53.486,51.144,Running,Exact duplicate,,
+P01-I03,2025-01-14 13:00:00,85.989,82.136,Running,Exact duplicate,,
+P03-I04,2024-03-05 15:00:00,39.426,37.448,Running,Exact duplicate,,
+P02-I02,2025-11-13 07:00:00,28.099,27.108,Running,Exact duplicate,,
+P01-I02,2025-02-10 09:00:00,43.421,42.336,Running,Exact duplicate,,
+P02-I02,2025-05-19 15:00:00,53.66,51.951,Running,Exact duplicate,,
+P03-I04,2024-08-12 12:00:00,51.188,49.142,Running,Exact duplicate,,
+P03-I04,2024-03-09 14:00:00,54.914,53.431,Running,Exact duplicate,,
+P03-I06,2024-03-05 15:00:00,44.966,43.884,Running,Exact duplicate,,
+P02-I06,2025-05-09 08:00:00,47.372,45.692,Running,Exact duplicate,,
+P01-I02,2024-10-07 07:00:00,0.0,0.0,Offline,Exact duplicate,,
+P02-I04,2025-06-12 06:00:00,7.451,7.256,Running,Exact duplicate,,
+P03-I03,2025-04-23 09:00:00,37.09,35.301,Running,Exact duplicate,,
+P01-I04,2024-09-07 17:00:00,18.808,18.031,Running,Exact duplicate,,
+P03-I04,2024-06-28 16:00:00,23.688,22.715,Running,Exact duplicate,,
+P01-I06,2025-01-15 11:00:00,79.57,75.637,Running,Exact duplicate,,
+P03-I03,2024-06-18 16:00:00,35.228,33.792,Running,Exact duplicate,,
+P03-I06,2025-02-22 09:00:00,44.78,42.809,Running,Exact duplicate,,
+P03-I01,2024-01-03 17:00:00,25.985,25.316,Running,Exact duplicate,,
+P02-I05,2025-10-08 10:00:00,73.022,70.846,Running,Exact duplicate,,
+P02-I01,2024-03-06 08:00:00,53.873,51.872,Running,Exact duplicate,,
+P02-I05,2024-02-15 14:00:00,81.933,78.297,Running,Exact duplicate,,
+P02-I01,2025-08-30 17:00:00,16.095,15.41,Running,Exact duplicate,,
+P01-I05,2025-06-10 14:00:00,47.382,45.611,Running,Exact duplicate,,
+P03-I06,2025-07-26 12:00:00,57.369,55.587,Running,Exact duplicate,,
+P01-I03,2025-05-17 12:00:00,81.864,79.775,Running,Exact duplicate,,
+P02-I06,2025-12-18 15:00:00,56.572,55.257,Running,Exact duplicate,,
+P01-I02,2024-12-13 15:00:00,45.941,44.791,Running,Exact duplicate,,
+P03-I05,2024-05-27 13:00:00,50.703,48.067,Running,Exact duplicate,,
+P02-I01,2025-05-12 11:00:00,78.261,75.538,Running,Exact duplicate,,
+P03-I04,2024-10-23 11:00:00,76.017,73.938,Running,Exact duplicate,,
+P02-I02,2024-12-27 12:00:00,75.099,71.674,Running,Exact duplicate,,
+P01-I01,2025-11-06 10:00:00,56.852,54.05,Running,Exact duplicate,,
+P02-I06,2025-11-16 16:00:00,52.555,51.14,Running,Exact duplicate,,
+P03-I01,2025-06-20 08:00:00,21.414,20.803,Running,Exact duplicate,,
+P03-I05,2024-05-16 17:00:00,23.344,22.598,Running,Exact duplicate,,
+P01-I02,2024-08-31 13:00:00,46.343,44.186,Running,Exact duplicate,,
+P01-I01,2024-03-06 10:00:00,51.586,49.387,Running,Exact duplicate,,
+P02-I06,2024-10-11 07:00:00,35.125,33.541,Running,Exact duplicate,,
+P02-I04,2025-10-09 06:00:00,7.517,7.176,Running,Exact duplicate,,
+P02-I05,2024-02-15 09:00:00,71.593,69.842,Running,Exact duplicate,,
+P03-I04,2024-05-28 09:00:00,40.912,39.419,Running,Exact duplicate,,
+P01-I02,2025-05-14 14:00:00,48.348,47.283,Running,Exact duplicate,,
+P01-I06,2025-08-20 09:00:00,38.522,37.22,Running,Exact duplicate,,
+P02-I01,2024-12-21 17:00:00,34.378,33.406,Running,Exact duplicate,,
+P02-I06,2024-01-11 07:00:00,35.518,34.286,Running,Exact duplicate,,
+P01-I03,2025-07-16 13:00:00,56.361,54.661,Running,Exact duplicate,,
+P02-I06,2025-08-01 06:00:00,6.298,5.982,Running,Exact duplicate,,
+P03-I05,2024-07-04 14:00:00,50.953,48.625,Running,Exact duplicate,,
+P03-I06,2024-08-30 16:00:00,35.024,33.574,Running,Exact duplicate,,
+P01-I03,2025-01-31 13:00:00,80.812,77.983,Running,Exact duplicate,,
+P02-I03,2025-09-12 11:00:00,58.645,57.262,Running,Exact duplicate,,
+P03-I01,2024-10-10 17:00:00,27.999,27.382,Running,Exact duplicate,,
+P03-I01,2024-06-15 14:00:00,32.929,31.83,Running,Exact duplicate,,
+P02-I04,2025-04-19 15:00:00,58.247,56.821,Running,Exact duplicate,,
+P03-I02,2025-07-06 12:00:00,49.451,48.047,Running,Exact duplicate,,
+P03-I01,2025-07-22 17:00:00,21.8,21.137,Running,Exact duplicate,,
+P03-I01,2024-03-29 16:00:00,38.336,37.391,Running,Exact duplicate,,
+P02-I05,2024-03-30 16:00:00,47.407,45.27,Running,Exact duplicate,,
+P02-I03,2025-05-20 16:00:00,43.422,42.086,Running,Exact duplicate,,
+P03-I05,2025-08-18 06:00:00,7.254,6.942,Running,Exact duplicate,,
+P01-I02,2025-08-21 09:00:00,36.237,34.761,Running,Exact duplicate,,
+P03-I01,2024-04-14 07:00:00,24.52,23.861,Running,Exact duplicate,,
+P01-I04,2025-07-08 11:00:00,47.863,46.473,Running,Exact duplicate,,
+P02-I03,2025-08-16 15:00:00,46.276,44.618,Running,Exact duplicate,,
+P02-I05,2024-08-22 10:00:00,58.688,55.88,Running,Exact duplicate,,
+P03-I04,2025-02-04 11:00:00,52.928,50.445,Running,Exact duplicate,,
+P02-I01,2025-09-15 08:00:00,30.638,29.079,Running,Exact duplicate,,
+P01-I01,2025-11-20 08:00:00,40.101,38.84,Running,Exact duplicate,,
+P03-I03,2024-09-03 06:00:00,8.564,8.247,Running,Exact duplicate,,
+P03-I01,2024-05-10 07:00:00,22.832,22.272,Running,Exact duplicate,,
+P02-I04,2024-07-22 14:00:00,48.711,46.472,Running,Exact duplicate,,
+P02-I01,2025-11-16 14:00:00,81.116,77.487,Running,Exact duplicate,,
+P01-I04,2024-12-17 15:00:00,41.814,40.818,Running,Exact duplicate,,
+P01-I03,2025-04-12 11:00:00,79.783,77.887,Running,Exact duplicate,,
+P01-I02,2025-12-26 17:00:00,21.721,20.98,Running,Exact duplicate,,
+P01-I03,2025-05-10 09:00:00,52.818,50.416,Running,Exact duplicate,,
+P03-I02,2025-07-19 16:00:00,31.118,29.59,Running,Exact duplicate,,
+P03-I06,2025-11-16 09:00:00,48.488,46.847,Running,Exact duplicate,,
+P01-I06,2024-09-06 17:00:00,21.493,20.762,Running,Exact duplicate,,
+P03-I04,2025-12-07 07:00:00,26.024,25.228,Running,Exact duplicate,,
+P03-I03,2025-03-31 14:00:00,54.323,51.581,Running,Exact duplicate,,
+P02-I06,2025-09-19 08:00:00,32.288,30.922,Running,Exact duplicate,,
+P03-I04,2024-12-05 08:00:00,48.674,47.024,Running,Exact duplicate,,
+P02-I05,2024-03-23 09:00:00,54.345,52.842,Running,Exact duplicate,,
+P01-I04,2025-06-29 11:00:00,50.784,49.079,Running,Exact duplicate,,
+P03-I05,2025-08-07 12:00:00,54.715,52.423,Running,Exact duplicate,,
+P01-I03,2024-11-07 17:00:00,24.668,23.911,Running,Exact duplicate,,
+P03-I01,2025-07-14 06:00:00,6.063,5.805,Running,Exact duplicate,,
+P02-I02,2025-08-24 15:00:00,36.42,34.771,Running,Exact duplicate,,
+P01-I06,2024-11-30 07:00:00,26.129,25.313,Running,Exact duplicate,,
+P03-I02,2024-12-05 16:00:00,46.497,44.429,Running,Exact duplicate,,
+P01-I06,2025-06-12 14:00:00,41.135,39.462,Running,Exact duplicate,,
+P02-I02,2024-11-08 17:00:00,34.058,33.284,Running,Exact duplicate,,
+P01-I04,2024-03-12 16:00:00,35.357,33.939,Running,Exact duplicate,,
+P03-I01,2025-02-26 06:00:00,9.89,9.417,Running,Exact duplicate,,
+P02-I06,2024-10-08 12:00:00,78.426,76.293,Running,Exact duplicate,,
+P03-I01,2025-10-27 08:00:00,38.657,37.232,Running,Exact duplicate,,
+P02-I04,2025-10-29 16:00:00,58.538,56.567,Running,Exact duplicate,,
+P01-I06,2024-02-24 06:00:00,10.176,9.695,Running,Exact duplicate,,
+P02-I03,2025-12-31 14:00:00,65.431,63.888,Running,Exact duplicate,,
+P02-I02,2025-05-05 16:00:00,38.709,37.086,Running,Exact duplicate,,
+P01-I05,2024-09-19 17:00:00,15.674,15.004,Running,Exact duplicate,,
+P03-I06,2024-06-22 12:00:00,60.287,58.298,Running,Exact duplicate,,
+P02-I03,2025-04-01 12:00:00,67.812,64.931,Running,Exact duplicate,,
+P02-I01,2025-12-28 17:00:00,31.027,30.086,Running,Exact duplicate,,
+P02-I03,2024-05-06 13:00:00,80.472,76.636,Running,Exact duplicate,,
+P01-I03,2024-08-10 12:00:00,51.299,49.072,Running,Exact duplicate,,
+P01-I02,2024-08-06 10:00:00,44.086,42.078,Running,Exact duplicate,,
+P01-I03,2025-03-05 06:00:00,9.822,9.554,Running,Exact duplicate,,
+P03-I01,2025-09-01 15:00:00,35.311,33.927,Running,Exact duplicate,,
+P01-I03,2024-08-06 11:00:00,51.014,49.816,Running,Exact duplicate,,
+P03-I02,2025-09-02 11:00:00,40.762,38.995,Running,Exact duplicate,,
+P02-I03,2024-04-04 15:00:00,54.124,52.863,Running,Exact duplicate,,
+P01-I05,2024-09-20 10:00:00,50.531,49.249,Running,Exact duplicate,,
+P01-I05,2025-04-16 07:00:00,25.191,24.234,Running,Exact duplicate,,
+P03-I06,2024-12-05 09:00:00,71.323,69.002,Running,Exact duplicate,,
+P01-I02,2025-01-16 11:00:00,68.898,66.329,Running,Exact duplicate,,
+P03-I01,2024-04-15 12:00:00,61.589,59.352,Running,Exact duplicate,,
+P03-I01,2025-02-03 14:00:00,52.658,51.048,Running,Exact duplicate,,
+P01-I03,2024-09-22 16:00:00,29.182,28.131,Running,Exact duplicate,,
+P01-I05,2025-10-31 06:00:00,11.004,10.616,Running,Exact duplicate,,
+P01-I04,2024-11-02 13:00:00,66.002,63.981,Running,Exact duplicate,,
+P03-I03,2025-12-21 17:00:00,28.976,27.717,Running,Exact duplicate,,
+P01-I03,2024-09-29 08:00:00,36.89,-8.0,Running,Exact duplicate,,
+P01-I05,2025-02-24 13:00:00,69.552,67.546,Running,Exact duplicate,,
+P01-I02,2024-10-24 07:00:00,30.557,29.712,Running,Exact duplicate,,
+P03-I03,2025-05-25 15:00:00,50.608,48.546,Running,Exact duplicate,,
+P02-I05,2024-03-07 06:00:00,9.104,8.879,Running,Exact duplicate,,
+P02-I02,2025-10-03 14:00:00,68.697,66.84,Running,Exact duplicate,,
+P03-I06,2024-09-28 11:00:00,41.749,40.533,Running,Exact duplicate,,
+P03-I04,2025-10-18 12:00:00,65.728,63.209,Running,Exact duplicate,,
+P03-I02,2025-08-14 14:00:00,49.396,47.067,Running,Exact duplicate,,
+P03-I03,2024-08-27 07:00:00,21.566,20.66,Running,Exact duplicate,,
+P02-I02,2024-08-21 07:00:00,17.704,17.277,Running,Exact duplicate,,
+P01-I01,2025-03-22 06:00:00,5.796,5.609,Running,Exact duplicate,,
+P01-I05,2024-08-21 11:00:00,52.506,50.105,Running,Exact duplicate,,
+P01-I02,2024-07-07 14:00:00,57.332,55.338,Running,Exact duplicate,,
+P02-I04,2024-03-23 15:00:00,47.854,45.8,Running,Exact duplicate,,
+P03-I02,2025-04-27 07:00:00,19.529,18.71,Running,Exact duplicate,,
+P02-I06,2024-06-29 10:00:00,43.965,41.98,Running,Exact duplicate,,
+P02-I05,2025-05-22 12:00:00,54.715,53.351,Running,Exact duplicate,,
+P03-I06,2025-09-10 12:00:00,58.3,56.488,Running,Exact duplicate,,
+P01-I03,2024-10-19 06:00:00,8.411,7.992,Running,Exact duplicate,,
+P01-I02,2024-12-23 12:00:00,59.191,57.051,Running,Exact duplicate,,
+P01-I03,2024-03-13 08:00:00,50.594,48.988,Running,Exact duplicate,,
+P03-I02,2024-01-23 14:00:00,76.726,74.429,Running,Exact duplicate,,
+P02-I02,2025-07-31 15:00:00,37.127,36.155,Running,Exact duplicate,,
+P01-I01,2024-01-24 10:00:00,54.674,51.869,Running,Exact duplicate,,
+P01-I04,2025-01-10 11:00:00,80.994,76.842,Running,Exact duplicate,,
+P01-I06,2025-04-02 13:00:00,74.696,71.98,Running,Exact duplicate,,
+P01-I01,2025-06-27 10:00:00,48.763,47.463,Running,Exact duplicate,,
+P03-I01,2024-08-17 15:00:00,32.97,32.142,Running,Exact duplicate,,
+P02-I06,2025-07-19 08:00:00,32.095,31.114,Running,Exact duplicate,,
+P03-I01,2024-07-21 12:00:00,44.08,42.223,Running,Exact duplicate,,
+P03-I06,2025-03-26 12:00:00,76.968,74.458,Running,Exact duplicate,,
+P03-I06,2024-05-11 14:00:00,70.106,66.462,Running,Exact duplicate,,
+P03-I03,2025-12-16 07:00:00,25.121,24.279,Running,Exact duplicate,,
+P03-I03,2024-12-23 16:00:00,42.409,41.095,Running,Exact duplicate,,
+P03-I02,2024-08-14 06:00:00,7.656,7.464,Running,Exact duplicate,,
+P02-I04,2024-11-03 07:00:00,13.699,13.153,Derated,Exact duplicate,,
+P03-I02,2024-09-08 07:00:00,22.099,21.399,Running,Exact duplicate,,
+P02-I01,2024-12-02 15:00:00,61.559,59.467,Running,Exact duplicate,,
+P02-I04,2025-01-22 08:00:00,40.42,39.193,Running,Exact duplicate,,
+P02-I01,2024-12-20 11:00:00,85.828,83.196,Running,Exact duplicate,,
+P01-I06,2024-07-07 12:00:00,58.288,55.627,Running,Exact duplicate,,
+P01-I06,2025-09-28 12:00:00,40.353,39.006,Running,Exact duplicate,,
+P03-I05,2025-04-13 08:00:00,37.102,36.091,Running,Exact duplicate,,
+P03-I05,2025-10-24 14:00:00,47.225,45.233,Running,Exact duplicate,,
+P02-I04,2024-10-25 15:00:00,46.459,45.161,Running,Exact duplicate,,
+P01-I03,2024-03-20 08:00:00,51.302,49.975,Running,Exact duplicate,,
+P01-I01,2024-04-05 12:00:00,54.489,52.711,Running,Exact duplicate,,
+P02-I03,2024-02-08 06:00:00,12.778,12.179,Running,Exact duplicate,,
+P02-I03,2025-01-13 07:00:00,29.327,28.409,Running,Exact duplicate,,
+P03-I01,2024-09-04 12:00:00,44.553,42.99,Running,Exact duplicate,,
+P01-I03,2025-09-28 10:00:00,41.922,40.479,Running,Exact duplicate,,
+P02-I01,2024-09-05 17:00:00,19.343,18.897,Running,Exact duplicate,,
+P02-I06,2025-08-27 17:00:00,18.989,18.298,Running,Exact duplicate,,
+P03-I05,2024-10-10 12:00:00,62.859,59.65,Running,Exact duplicate,,
+P01-I04,2024-06-25 13:00:00,41.062,40.034,Running,Exact duplicate,,
+P03-I01,2024-02-06 06:00:00,7.922,7.52,Running,Exact duplicate,,
+P03-I01,2024-06-27 13:00:00,54.764,53.155,Running,Exact duplicate,,
+P02-I02,2025-12-22 13:00:00,63.391,61.533,Running,Exact duplicate,,
+P02-I05,2025-12-13 12:00:00,64.939,61.638,Running,Exact duplicate,,
+P01-I06,2024-11-07 08:00:00,36.583,35.704,Running,Exact duplicate,,
+P02-I06,2024-06-24 15:00:00,53.907,52.438,Running,Exact duplicate,,
+P02-I02,2025-04-03 10:00:00,66.605,64.305,Running,Exact duplicate,,
+P01-I03,2024-06-29 16:00:00,34.752,33.576,Running,Exact duplicate,,
+P03-I04,2025-08-01 08:00:00,25.682,24.852,Running,Exact duplicate,,
+P02-I03,2024-10-01 14:00:00,91.397,88.687,Running,Exact duplicate,,
+P01-I04,2025-09-25 13:00:00,44.724,42.872,Running,Exact duplicate,,
+P02-I02,2024-02-22 06:00:00,8.445,8.142,Running,Exact duplicate,,
+P01-I01,2024-09-02 11:00:00,46.119,45.095,Running,Exact duplicate,,
+P01-I03,2025-04-15 15:00:00,52.565,50.726,Running,Exact duplicate,,
+P01-I06,2025-01-26 14:00:00,65.636,62.637,Running,Exact duplicate,,
+P01-I04,2025-10-05 09:00:00,35.545,33.786,Running,Exact duplicate,,
+P01-I04,2025-03-06 11:00:00,68.881,67.31,Running,Exact duplicate,,
+P01-I06,2025-07-06 07:00:00,17.502,17.094,Running,Exact duplicate,,
+P01-I06,2024-10-15 11:00:00,73.712,70.758,Running,Exact duplicate,,
+P01-I04,2024-03-22 15:00:00,43.091,40.899,Running,Exact duplicate,,
+P02-I04,2025-03-14 13:00:00,77.845,74.42,Running,Exact duplicate,,
+P03-I05,2024-01-12 14:00:00,53.41,51.014,Running,Exact duplicate,,
+P03-I05,2025-03-14 14:00:00,61.31,58.549,Running,Exact duplicate,,
+P02-I06,2025-03-23 10:00:00,66.616,63.678,Running,Exact duplicate,,
+P03-I02,2024-11-17 16:00:00,45.306,43.918,Running,Exact duplicate,,
+P01-I04,2025-06-04 06:00:00,7.587,7.3,Running,Exact duplicate,,
+P01-I02,2024-01-26 17:00:00,26.835,25.731,Running,Exact duplicate,,
+P02-I02,2024-10-19 15:00:00,67.93,64.749,Running,Exact duplicate,,
+P03-I02,2025-01-26 17:00:00,25.146,24.358,Running,Exact duplicate,,
+P02-I04,2024-06-10 14:00:00,54.016,52.028,Running,Exact duplicate,,
+P01-I05,2025-10-03 17:00:00,24.777,23.75,Running,Exact duplicate,,
+P01-I03,2024-07-10 08:00:00,41.975,40.857,Running,Exact duplicate,,
+P03-I04,2024-01-18 14:00:00,55.052,52.416,Running,Exact duplicate,,
+P02-I06,2025-01-28 15:00:00,64.244,61.017,Running,Exact duplicate,,
+P01-I06,2025-01-31 13:00:00,77.319,74.377,Running,Exact duplicate,,
+P02-I02,2024-02-10 12:00:00,67.978,65.717,Running,Exact duplicate,,
+P01-I01,2024-12-05 09:00:00,42.764,40.606,Running,Exact duplicate,,
+P03-I06,2024-06-18 12:00:00,56.17,53.428,Running,Exact duplicate,,
+P03-I01,2024-08-25 06:00:00,5.893,5.629,Running,Exact duplicate,,
+P03-I03,2025-02-16 11:00:00,63.565,60.46,Running,Exact duplicate,,
+P03-I02,2024-09-20 17:00:00,20.049,19.235,Running,Exact duplicate,,
+P03-I04,2024-05-06 09:00:00,40.367,38.319,Running,Exact duplicate,,
+P03-I06,2024-08-25 09:00:00,39.116,37.417,Running,Exact duplicate,,
+P02-I06,2025-07-23 09:00:00,43.318,42.179,Running,Exact duplicate,,
+P02-I03,2025-12-04 16:00:00,45.701,43.681,Running,Exact duplicate,,
+P03-I01,2025-11-24 12:00:00,58.93,57.001,Running,Exact duplicate,,
+P01-I06,2025-10-25 12:00:00,71.11,68.31,Running,Exact duplicate,,
+P01-I05,2025-04-16 10:00:00,49.466,47.182,Running,Exact duplicate,,
+P02-I03,2024-11-19 17:00:00,32.752,31.437,Running,Exact duplicate,,
+P01-I04,2025-12-12 08:00:00,37.601,36.619,Running,Exact duplicate,,
+P01-I02,2024-04-07 15:00:00,52.304,49.589,Running,Exact duplicate,,
+P02-I03,2024-07-11 16:00:00,36.266,34.71,Running,Exact duplicate,,
+P03-I06,2025-09-01 08:00:00,0.0,0.0,Offline,Exact duplicate,,
+P03-I01,2025-09-16 16:00:00,25.621,24.947,Running,Exact duplicate,,
+P02-I04,2024-08-22 14:00:00,56.899,54.037,Running,Exact duplicate,,
+P01-I04,2025-11-18 08:00:00,32.989,31.388,Running,Exact duplicate,,
+P02-I03,2024-06-21 13:00:00,64.113,61.449,Running,Exact duplicate,,
+P01-I02,2024-05-27 09:00:00,53.56,50.876,Running,Exact duplicate,,
+P02-I06,2024-01-19 07:00:00,26.092,25.125,Running,Exact duplicate,,
+P03-I03,2025-08-12 08:00:00,38.492,36.679,Running,Exact duplicate,,
+P01-I01,2024-05-02 13:00:00,66.51,64.278,Running,Exact duplicate,,
+P02-I04,2024-12-26 09:00:00,43.082,41.745,Running,Exact duplicate,,
+P01-I03,2025-12-07 16:00:00,41.206,40.199,Running,Exact duplicate,,
+P02-I06,2025-08-19 14:00:00,68.274,65.559,Running,Exact duplicate,,
+P03-I06,2024-06-22 14:00:00,55.295,53.985,Running,Exact duplicate,,
+P03-I06,2025-04-05 12:00:00,56.187,53.608,Running,Exact duplicate,,
+P01-I06,2024-04-28 13:00:00,69.394,67.847,Running,Exact duplicate,,
+P02-I05,2025-08-18 08:00:00,47.461,45.511,Running,Exact duplicate,,
+P01-I05,2025-02-16 09:00:00,71.305,67.863,Running,Exact duplicate,,
+P02-I03,2025-03-07 07:00:00,33.938,32.589,Running,Exact duplicate,,
+P02-I05,2025-10-18 16:00:00,46.164,44.591,Running,Exact duplicate,,
+P01-I02,2024-12-21 15:00:00,61.936,59.864,Running,Exact duplicate,,
+P02-I06,2025-12-11 07:00:00,34.705,33.861,Running,Exact duplicate,,
+P02-I05,2025-02-25 08:00:00,51.501,49.012,Running,Exact duplicate,,
+P02-I03,2024-03-05 06:00:00,9.244,8.836,Running,Exact duplicate,,
+P02-I02,2025-02-05 07:00:00,39.507,38.329,Running,Exact duplicate,,
+P02-I04,2024-07-25 08:00:00,34.15,32.938,Running,Exact duplicate,,
+P03-I03,2024-08-04 12:00:00,44.465,42.508,Running,Exact duplicate,,
+P03-I02,2024-07-16 10:00:00,33.169,31.674,Running,Exact duplicate,,
+P03-I01,2025-02-09 08:00:00,35.183,34.16,Running,Exact duplicate,,
+P03-I02,2024-11-08 14:00:00,63.59,61.148,Running,Exact duplicate,,
+P02-I01,2025-07-25 15:00:00,33.567,31.827,Running,Exact duplicate,,
+P02-I01,2025-07-30 17:00:00,24.231,23.124,Running,Exact duplicate,,
+P03-I02,2024-11-15 11:00:00,61.817,58.704,Running,Exact duplicate,,
+P03-I05,2024-01-29 17:00:00,24.765,23.649,Running,Exact duplicate,,
+P01-I03,2025-05-16 16:00:00,50.964,48.437,Running,Exact duplicate,,
+P02-I04,2024-12-24 07:00:00,23.282,22.55,Running,Exact duplicate,,
+P03-I02,2024-06-16 14:00:00,40.725,38.67,Running,Exact duplicate,,
+P03-I06,2024-02-28 11:00:00,63.772,61.688,Running,Exact duplicate,,
+P01-I03,2024-11-01 10:00:00,63.127,61.576,Running,Exact duplicate,,
+P02-I04,2025-10-16 10:00:00,75.244,72.581,Running,Exact duplicate,,
+P02-I03,2025-06-13 15:00:00,33.684,32.066,Running,Exact duplicate,,
+P03-I01,2024-05-05 10:00:00,46.596,44.915,Running,Exact duplicate,,
+P03-I02,2025-12-20 13:00:00,69.987,66.83,Running,Exact duplicate,,
+P02-I06,2025-12-04 09:00:00,55.108,53.81,Running,Exact duplicate,,
+P01-I06,2024-07-08 09:00:00,49.906,47.84,Running,Exact duplicate,,
+P02-I04,2025-12-02 11:00:00,77.322,74.335,Running,Exact duplicate,,
+P01-I01,2025-06-23 13:00:00,39.32,37.881,Running,Exact duplicate,,
+P02-I03,2024-01-19 07:00:00,26.564,25.574,Running,Exact duplicate,,
+P03-I02,2024-09-21 10:00:00,40.638,38.626,Running,Exact duplicate,,
+P03-I02,2024-04-22 13:00:00,72.961,69.321,Running,Exact duplicate,,
+P01-I05,2025-04-08 14:00:00,56.072,53.531,Running,Exact duplicate,,
+P02-I06,2025-01-09 06:00:00,9.551,9.067,Running,Exact duplicate,,
+P02-I01,2025-07-14 16:00:00,25.94,25.173,Running,Exact duplicate,,
+P02-I06,2024-04-26 16:00:00,41.066,39.008,Running,Exact duplicate,,
+P01-I02,2024-06-28 14:00:00,42.118,40.703,Running,Exact duplicate,,
+P03-I04,2025-05-29 10:00:00,55.601,52.921,Running,Exact duplicate,,
+P01-I06,2025-10-22 15:00:00,61.265,58.496,Running,Exact duplicate,,
+P02-I05,2024-08-08 13:00:00,66.052,63.356,Running,Exact duplicate,,
+P03-I05,2025-07-15 11:00:00,53.237,50.591,Running,Exact duplicate,,
+P02-I06,2025-05-05 15:00:00,0.0,0.0,Offline,Exact duplicate,,
+P01-I03,2024-09-22 07:00:00,20.688,20.198,Running,Exact duplicate,,
+P02-I06,2025-09-23 09:00:00,38.464,37.448,Running,Exact duplicate,,
+P01-I04,2024-06-14 16:00:00,30.596,29.143,Running,Exact duplicate,,
+P02-I02,2025-12-12 13:00:00,65.611,63.772,Running,Exact duplicate,,
+P03-I05,2024-06-28 16:00:00,24.363,23.46,Running,Exact duplicate,,
+P03-I03,2025-03-19 09:00:00,58.53,55.529,Running,Exact duplicate,,
+P01-I01,2024-03-13 10:00:00,57.484,55.953,Running,Exact duplicate,,
+P03-I05,2024-05-30 06:00:00,7.327,7.144,Running,Exact duplicate,,
+P02-I01,2024-09-23 08:00:00,26.835,25.93,Running,Exact duplicate,,
+P03-I02,2025-01-30 10:00:00,56.238,54.592,Running,Exact duplicate,,
+P02-I01,2024-01-31 13:00:00,68.874,66.515,Running,Exact duplicate,,
+P01-I02,2024-04-24 12:00:00,64.768,62.154,Running,Exact duplicate,,
+P02-I02,2024-04-10 09:00:00,49.458,47.848,Running,Exact duplicate,,
+P02-I02,2025-03-20 10:00:00,62.782,61.174,Running,Exact duplicate,,
+P03-I03,2024-08-10 10:00:00,41.851,39.883,Running,Exact duplicate,,
+P02-I03,2024-09-26 06:00:00,7.306,7.141,Running,Exact duplicate,,
+P02-I05,2025-08-20 15:00:00,35.67,34.054,Running,Exact duplicate,,
+P01-I06,2025-10-27 06:00:00,7.65,7.371,Running,Exact duplicate,,
+P01-I06,2025-08-19 09:00:00,44.421,43.206,Running,Exact duplicate,,
+P02-I06,2024-09-24 10:00:00,35.017,33.358,Running,Exact duplicate,,
+P03-I02,2024-06-25 08:00:00,27.608,26.336,Running,Exact duplicate,,
+P03-I03,2025-04-18 11:00:00,54.735,51.966,Running,Exact duplicate,,
+P02-I06,2024-04-19 07:00:00,35.882,34.23,Running,Exact duplicate,,
+P02-I05,2025-03-08 06:00:00,12.15,11.658,Running,Exact duplicate,,
+P01-I05,2025-09-21 07:00:00,23.048,22.196,Running,Exact duplicate,,
+P02-I02,2024-08-25 16:00:00,36.03,34.666,Running,Exact duplicate,,
+P03-I05,2025-04-30 13:00:00,45.436,43.584,Running,Exact duplicate,,
+P01-I06,2024-12-20 14:00:00,64.784,63.186,Running,Exact duplicate,,
+P01-I04,2024-10-28 16:00:00,39.635,38.324,Running,Exact duplicate,,
+P01-I01,2025-10-28 07:00:00,23.085,22.432,Running,Exact duplicate,,
+P02-I03,2025-06-01 08:00:00,36.906,35.976,Running,Exact duplicate,,
+P01-I01,2024-08-16 14:00:00,37.671,36.829,Running,Exact duplicate,,
+P02-I04,2024-10-12 17:00:00,23.632,22.483,Running,Exact duplicate,,
+P03-I01,2025-05-24 11:00:00,70.79,68.334,Running,Exact duplicate,,
+P03-I05,2025-12-31 17:00:00,23.127,22.001,Running,Exact duplicate,,
+P01-I04,2024-07-09 11:00:00,42.212,40.938,Running,Exact duplicate,,
+P02-I04,2024-10-16 15:00:00,48.984,46.96,Running,Exact duplicate,,
+P01-I03,2025-02-15 11:00:00,73.268,70.816,Running,Exact duplicate,,
+P03-I03,2025-11-15 10:00:00,52.211,50.629,Running,Exact duplicate,,
+P03-I03,2025-05-24 14:00:00,65.889,63.96,Running,Exact duplicate,,
+P02-I01,2025-07-22 07:00:00,21.718,21.154,Running,Exact duplicate,,
+P03-I03,2024-06-21 12:00:00,61.981,58.955,Running,Exact duplicate,,
+P03-I01,2025-01-16 15:00:00,51.325,49.906,Running,Exact duplicate,,
+P01-I03,2024-09-08 13:00:00,45.648,44.219,Running,Exact duplicate,,
+P01-I06,2024-07-18 12:00:00,49.605,47.865,Running,Exact duplicate,,
+P03-I05,2025-09-19 07:00:00,20.384,19.571,Running,Exact duplicate,,
+P02-I01,2024-09-30 17:00:00,20.9,19.952,Running,Exact duplicate,,
+P03-I05,2025-11-11 17:00:00,28.938,28.194,Running,Exact duplicate,,
+P02-I03,2024-07-31 06:00:00,8.824,8.568,Running,Exact duplicate,,
+P01-I03,2024-07-09 15:00:00,39.283,37.641,Running,Exact duplicate,,
+P02-I05,2025-05-13 17:00:00,27.56,26.4,Running,Exact duplicate,,
+P01-I03,2025-03-25 10:00:00,70.733,67.539,Running,Exact duplicate,,
+P03-I03,2024-04-12 17:00:00,22.826,22.178,Running,Exact duplicate,,
+P01-I02,2025-08-22 08:00:00,33.912,32.169,Running,Exact duplicate,,
+P02-I02,2025-09-09 12:00:00,62.719,60.787,Running,Exact duplicate,,
+P02-I01,2024-03-11 16:00:00,47.041,45.436,Running,Exact duplicate,,
+P02-I06,2025-09-22 08:00:00,34.471,33.461,Running,Exact duplicate,,
+P01-I04,2025-02-01 15:00:00,59.136,57.238,Running,Exact duplicate,,
+P02-I02,2024-06-15 09:00:00,37.422,35.733,Running,Exact duplicate,,
+P03-I05,2025-12-06 06:00:00,9.753,9.259,Running,Exact duplicate,,
+P01-I03,2024-03-27 08:00:00,42.834,41.043,Running,Exact duplicate,,
+P02-I03,2025-02-04 17:00:00,35.066,34.095,Running,Exact duplicate,,
+P02-I04,2025-04-05 12:00:00,68.5,66.113,Running,Exact duplicate,,
+P03-I06,2025-02-25 17:00:00,28.128,26.888,Running,Exact duplicate,,
+P03-I05,2024-03-17 16:00:00,37.395,35.548,Running,Exact duplicate,,
+P01-I05,2025-01-06 14:00:00,62.181,59.199,Running,Exact duplicate,,
+P01-I04,2025-06-10 17:00:00,19.807,19.039,Running,Exact duplicate,,
+P01-I05,2025-02-10 12:00:00,66.685,64.49,Running,Exact duplicate,,
+P03-I04,2024-01-30 09:00:00,42.879,41.597,Running,Exact duplicate,,
+P01-I06,2025-07-05 14:00:00,53.206,50.515,Running,Exact duplicate,,
+P03-I04,2024-01-27 15:00:00,61.525,59.598,Running,Exact duplicate,,
+P03-I02,2024-03-29 13:00:00,66.092,62.891,Running,Exact duplicate,,
+P03-I03,2025-11-04 13:00:00,57.399,55.333,Running,Exact duplicate,,
+P01-I02,2024-02-01 06:00:00,9.7,9.294,Running,Exact duplicate,,
+P03-I04,2024-05-25 10:00:00,62.65,61.206,Running,Exact duplicate,,
+P02-I03,invalid,28.468,27.367,Running,Conflicting key,,
+P01-I05,invalid,47.538,45.22,Running,Conflicting key,,
+P02-I01,invalid,16.651,16.263,Running,Conflicting key,,
+P03-I05,invalid,77.111,73.803,Running,Conflicting key,,
+P02-I03,invalid,86.373,84.113,Running,Conflicting key,,
+P02-I02,invalid,75.21,72.55,Running,Conflicting key,,
+P02-I06,invalid,21.84,21.139,Running,Conflicting key,,
+P03-I06,invalid,57.927,55.372,Running,Conflicting key,,
+P02-I06,invalid,23.344,22.435,Running,Conflicting key,,
+P02-I03,invalid,30.478,29.457,Running,Conflicting key,,
+P02-I02,invalid,52.016,49.324,Running,Conflicting key,,
+P01-I01,invalid,47.062,44.658,Running,Conflicting key,,
+P01-I06,invalid,9.487,9.11,Running,Conflicting key,,
+P01-I06,invalid,17.382,16.985,Running,Conflicting key,,
+P02-I02,invalid,24.213,23.078,Running,Conflicting key,,
+P03-I02,invalid,60.424,58.541,Running,Conflicting key,,
+P03-I04,invalid,25.479,24.703,Running,Conflicting key,,
+P02-I02,invalid,30.077,28.981,Running,Conflicting key,,
+P02-I05,invalid,57.444,54.945,Running,Conflicting key,,
+P02-I02,invalid,80.469,78.066,Running,Conflicting key,,
+P01-I04,invalid,20.445,19.484,Running,Conflicting key,,
+P02-I05,invalid,65.315,62.589,Running,Conflicting key,,
+P03-I04,invalid,45.12,44.011,Running,Conflicting key,,
+P03-I02,invalid,18.071,17.627,Running,Conflicting key,,
+P03-I05,invalid,84.646,81.307,Running,Conflicting key,,
+P01-I05,invalid,9.929,9.642,Running,Conflicting key,,
+P01-I04,invalid,54.3,53.064,Running,Conflicting key,,
+P02-I05,invalid,70.991,68.36,Running,Conflicting key,,
+P01-I03,invalid,54.773,53.051,Running,Conflicting key,,
+P02-I01,invalid,40.497,39.578,Running,Conflicting key,,
+P03-I06,invalid,10.799,10.416,Running,Conflicting key,,
+P02-I02,invalid,30.833,30.023,Running,Conflicting key,,
+P01-I06,invalid,64.141,62.033,Running,Conflicting key,,
+P01-I05,invalid,46.172,45.106,Running,Conflicting key,,
+P02-I01,invalid,16.618,16.141,Running,Conflicting key,,
+P02-I05,invalid,30.075,29.179,Running,Conflicting key,,
+P01-I04,invalid,55.936,53.959,Running,Conflicting key,,
+P02-I01,invalid,56.684,55.075,Running,Conflicting key,,
+P01-I03,invalid,31.153,29.608,Running,Conflicting key,,
+P03-I06,invalid,33.665,32.757,Running,Conflicting key,,
+P03-I05,invalid,37.881,36.571,Running,Conflicting key,,
+P03-I05,invalid,0.0,0.0,Offline,Conflicting key,,
+P01-I01,invalid,35.208,33.379,Running,Conflicting key,,
+P01-I03,invalid,68.92,67.074,Running,Conflicting key,,
+P02-I03,invalid,22.206,21.285,Running,Conflicting key,,
+P03-I05,invalid,40.576,39.108,Running,Conflicting key,,
+BAD-ID,2025-01-09 17:00:00,28.566,27.435,Running,"Invalid timestamp, inverter or status",,
+BAD-ID,2025-01-14 17:00:00,29.6,28.113,Running,"Invalid timestamp, inverter or status",,
+BAD-ID,2025-11-07 15:00:00,53.197,50.502,Running,"Invalid timestamp, inverter or status",,
+BAD-ID,2025-02-03 15:00:00,44.541,42.472,Running,"Invalid timestamp, inverter or status",,
+P02-I04,,55.423,52.927,Running,"Invalid timestamp, inverter or status",,
+P01-I02,,37.969,36.479,Running,"Invalid timestamp, inverter or status",,
+BAD-ID,2024-04-25 13:00:00,73.224,71.029,Running,"Invalid timestamp, inverter or status",,
+BAD-ID,2025-11-08 17:00:00,25.438,24.278,Running,"Invalid timestamp, inverter or status",,
+BAD-ID,2024-10-17 14:00:00,55.215,53.691,Running,"Invalid timestamp, inverter or status",,
+BAD-ID,2024-07-03 06:00:00,6.994,6.711,Running,"Invalid timestamp, inverter or status",,
+BAD-ID,2025-08-29 06:00:00,7.423,7.156,Running,"Invalid timestamp, inverter or status",,
+BAD-ID,2024-01-02 08:00:00,51.912,49.647,Running,"Invalid timestamp, inverter or status",,
+BAD-ID,2024-12-09 14:00:00,61.555,59.396,Running,"Invalid timestamp, inverter or status",,
+P03-I01,,29.514,28.823,Running,"Invalid timestamp, inverter or status",,
+BAD-ID,2025-04-15 10:00:00,43.31,41.138,Running,"Invalid timestamp, inverter or status",,
+BAD-ID,2024-10-06 12:00:00,48.96,47.665,Running,"Invalid timestamp, inverter or status",,
+P03-I03,,77.168,74.599,Running,"Invalid timestamp, inverter or status",,
+BAD-ID,2025-09-10 14:00:00,52.131,50.102,Running,"Invalid timestamp, inverter or status",,
+BAD-ID,2025-05-18 06:00:00,8.332,8.11,Running,"Invalid timestamp, inverter or status",,
+BAD-ID,2024-01-25 12:00:00,62.0,59.774,Running,"Invalid timestamp, inverter or status",,
+BAD-ID,2025-10-15 10:00:00,76.1,73.497,Running,"Invalid timestamp, inverter or status",,
+BAD-ID,2024-04-28 07:00:00,30.583,29.804,Running,"Invalid timestamp, inverter or status",,
+BAD-ID,2024-08-26 14:00:00,37.102,35.338,Running,"Invalid timestamp, inverter or status",,
+BAD-ID,2025-01-20 15:00:00,52.076,50.193,Running,"Invalid timestamp, inverter or status",,
+BAD-ID,2024-11-19 17:00:00,21.331,20.505,Running,"Invalid timestamp, inverter or status",,
+BAD-ID,2025-02-09 10:00:00,47.853,45.584,Running,"Invalid timestamp, inverter or status",,
+BAD-ID,2025-11-28 13:00:00,65.593,62.208,Running,"Invalid timestamp, inverter or status",,
+BAD-ID,2024-04-14 10:00:00,56.923,55.14,Running,"Invalid timestamp, inverter or status",,
+BAD-ID,2024-01-08 13:00:00,75.196,71.91,Running,"Invalid timestamp, inverter or status",,
+BAD-ID,2025-02-06 10:00:00,72.631,70.512,Running,"Invalid timestamp, inverter or status",,
+BAD-ID,2024-12-30 08:00:00,63.077,60.287,Running,"Invalid timestamp, inverter or status",,
+BAD-ID,2025-05-27 17:00:00,25.18,24.195,Running,"Invalid timestamp, inverter or status",,
+BAD-ID,2025-04-17 17:00:00,29.601,28.864,Running,"Invalid timestamp, inverter or status",,
+BAD-ID,2024-10-08 07:00:00,21.948,20.858,Running,"Invalid timestamp, inverter or status",,
+BAD-ID,2024-07-22 10:00:00,52.972,51.128,Running,"Invalid timestamp, inverter or status",,
+BAD-ID,2025-11-21 07:00:00,28.302,26.851,Running,"Invalid timestamp, inverter or status",,
+BAD-ID,2025-07-20 15:00:00,38.076,37.191,Running,"Invalid timestamp, inverter or status",,
+BAD-ID,2024-08-12 11:00:00,49.806,48.418,Running,"Invalid timestamp, inverter or status",,
+BAD-ID,2024-09-17 07:00:00,25.635,24.537,Running,"Invalid timestamp, inverter or status",,
+BAD-ID,2025-08-20 10:00:00,50.271,48.533,Running,"Invalid timestamp, inverter or status",,
+BAD-ID,2024-05-16 13:00:00,47.13,45.235,Running,"Invalid timestamp, inverter or status",,
+BAD-ID,2025-07-10 16:00:00,30.12,28.613,Running,"Invalid timestamp, inverter or status",,
+BAD-ID,2024-08-29 13:00:00,35.243,33.62,Running,"Invalid timestamp, inverter or status",,
+BAD-ID,2024-08-24 17:00:00,21.69,20.715,Running,"Invalid timestamp, inverter or status",,
+BAD-ID,2025-09-01 09:00:00,44.255,42.037,Running,"Invalid timestamp, inverter or status",,
+BAD-ID,2024-06-07 15:00:00,33.18,31.994,Running,"Invalid timestamp, inverter or status",,
+BAD-ID,2025-04-11 11:00:00,61.847,58.847,Running,"Invalid timestamp, inverter or status",,
+BAD-ID,2024-09-14 06:00:00,6.578,6.329,Running,"Invalid timestamp, inverter or status",,
+BAD-ID,2024-06-10 10:00:00,47.327,46.218,Running,"Invalid timestamp, inverter or status",,
+BAD-ID,2024-03-21 17:00:00,29.603,28.782,Running,"Invalid timestamp, inverter or status",,
+BAD-ID,2024-05-07 08:00:00,31.092,30.209,Running,"Invalid timestamp, inverter or status",,
+BAD-ID,2024-07-13 11:00:00,69.658,67.759,Running,"Invalid timestamp, inverter or status",,
+BAD-ID,2025-07-01 12:00:00,41.755,40.44,Running,"Invalid timestamp, inverter or status",,
+BAD-ID,2025-05-20 06:00:00,7.973,7.628,Running,"Invalid timestamp, inverter or status",,
+P02-I06,2024-03-05 06:00:00,8.92,,Running,Missing or physically invalid energy,P02,110.0
+P03-I04,2024-07-31 14:00:00,57.293,,Running,Missing or physically invalid energy,P03,95.0
+P02-I01,2024-06-26 12:00:00,58.45,-8.0,Running,Missing or physically invalid energy,P02,95.0
+P01-I05,2025-08-03 13:00:00,57.706,-8.0,Running,Missing or physically invalid energy,P01,100.0
+P01-I06,2025-08-30 15:00:00,50.542,,Running,Missing or physically invalid energy,P01,110.0
+P03-I04,2024-07-20 10:00:00,47.43,,Running,Missing or physically invalid energy,P03,95.0
+P02-I02,2024-03-13 08:00:00,50.244,-8.0,Running,Missing or physically invalid energy,P02,100.0
+P01-I02,2025-05-16 13:00:00,71.732,,Running,Missing or physically invalid energy,P01,100.0
+P01-I01,2024-04-07 11:00:00,72.718,-8.0,Running,Missing or physically invalid energy,P01,95.0
+P03-I05,2024-03-26 10:00:00,58.392,,Running,Missing or physically invalid energy,P03,100.0
+P02-I01,2025-09-21 16:00:00,32.658,-8.0,Running,Missing or physically invalid energy,P02,95.0
+P02-I01,2025-05-28 14:00:00,78.67,,Running,Missing or physically invalid energy,P02,95.0
+P03-I04,2024-09-05 08:00:00,30.936,-8.0,Running,Missing or physically invalid energy,P03,95.0
+P03-I02,2024-08-01 14:00:00,53.375,,Running,Missing or physically invalid energy,P03,100.0
+P01-I01,2024-12-16 16:00:00,33.42,-8.0,Running,Missing or physically invalid energy,P01,95.0
+P01-I03,2024-05-03 08:00:00,36.087,-8.0,Running,Missing or physically invalid energy,P01,110.0
+P02-I01,2025-09-28 06:00:00,7.931,-8.0,Running,Missing or physically invalid energy,P02,95.0
+P01-I01,2024-02-14 14:00:00,57.019,,Running,Missing or physically invalid energy,P01,95.0
+P02-I03,2025-10-08 09:00:00,72.474,,Running,Missing or physically invalid energy,P02,110.0
+P03-I01,2024-09-13 06:00:00,6.03,-8.0,Running,Missing or physically invalid energy,P03,95.0
+P03-I05,2025-04-27 14:00:00,58.48,,Running,Missing or physically invalid energy,P03,100.0
+P01-I05,2025-01-15 10:00:00,74.701,,Running,Missing or physically invalid energy,P01,100.0
+P01-I01,2024-08-15 07:00:00,18.125,-8.0,Running,Missing or physically invalid energy,P01,95.0
+P02-I01,2024-05-26 13:00:00,59.766,,Running,Missing or physically invalid energy,P02,95.0
+P02-I03,2025-05-23 09:00:00,71.465,-8.0,Running,Missing or physically invalid energy,P02,110.0
+P02-I02,2025-01-07 13:00:00,66.535,-8.0,Running,Missing or physically invalid energy,P02,100.0
+P01-I04,2025-06-25 13:00:00,58.11,-8.0,Running,Missing or physically invalid energy,P01,95.0
+P03-I01,2024-10-20 15:00:00,51.608,,Running,Missing or physically invalid energy,P03,95.0
+P01-I06,2024-02-28 06:00:00,11.097,,Running,Missing or physically invalid energy,P01,110.0
+P01-I01,2024-03-29 07:00:00,26.987,,Running,Missing or physically invalid energy,P01,95.0
+P02-I02,2024-08-23 09:00:00,44.019,-8.0,Running,Missing or physically invalid energy,P02,100.0
+P01-I04,2025-12-01 08:00:00,40.954,,Running,Missing or physically invalid energy,P01,95.0
+P02-I01,2024-01-23 16:00:00,37.974,-8.0,Running,Missing or physically invalid energy,P02,95.0
+P03-I02,2025-09-27 08:00:00,34.536,-8.0,Running,Missing or physically invalid energy,P03,100.0
+P02-I05,2024-03-25 17:00:00,31.275,-8.0,Running,Missing or physically invalid energy,P02,100.0
+P03-I03,2025-05-20 17:00:00,18.688,,Running,Missing or physically invalid energy,P03,110.0
+P03-I02,2025-07-30 14:00:00,55.411,-8.0,Running,Missing or physically invalid energy,P03,100.0
+P01-I05,2024-11-03 08:00:00,40.552,-8.0,Running,Missing or physically invalid energy,P01,100.0
+P01-I04,2024-11-08 08:00:00,36.015,-8.0,Running,Missing or physically invalid energy,P01,95.0
+P01-I01,2024-02-17 14:00:00,53.252,-8.0,Running,Missing or physically invalid energy,P01,95.0
+P03-I05,2024-02-24 16:00:00,37.782,-8.0,Running,Missing or physically invalid energy,P03,100.0
+P01-I05,2025-10-19 10:00:00,83.624,,Running,Missing or physically invalid energy,P01,100.0
+P01-I02,2025-01-05 13:00:00,63.795,,Running,Missing or physically invalid energy,P01,100.0
+P02-I04,2025-05-31 09:00:00,47.912,,Running,Missing or physically invalid energy,P02,95.0
+P01-I06,2024-11-30 17:00:00,28.044,-8.0,Running,Missing or physically invalid energy,P01,110.0
+P01-I02,2025-03-31 16:00:00,45.463,-8.0,Running,Missing or physically invalid energy,P01,100.0
+P03-I05,2024-03-22 10:00:00,61.361,,Running,Missing or physically invalid energy,P03,100.0
+P03-I06,2024-12-31 11:00:00,68.035,,Running,Missing or physically invalid energy,P03,110.0
+P03-I05,2024-11-22 14:00:00,69.308,,Running,Missing or physically invalid energy,P03,100.0
+P03-I04,2024-02-10 13:00:00,57.952,,Running,Missing or physically invalid energy,P03,95.0
+P01-I06,2025-04-12 08:00:00,41.62,,Running,Missing or physically invalid energy,P01,110.0
+P03-I04,2025-03-24 16:00:00,41.266,,Running,Missing or physically invalid energy,P03,95.0
+P02-I02,2024-06-01 09:00:00,35.445,,Running,Missing or physically invalid energy,P02,100.0
+P01-I02,2024-06-10 15:00:00,44.823,,Running,Missing or physically invalid energy,P01,100.0
+P01-I05,2025-11-26 16:00:00,59.37,,Running,Missing or physically invalid energy,P01,100.0
+P03-I02,2024-07-08 13:00:00,42.436,,Running,Missing or physically invalid energy,P03,100.0
+P01-I05,2024-04-16 12:00:00,84.458,,Running,Missing or physically invalid energy,P01,100.0
+P02-I05,2024-09-23 11:00:00,50.062,-8.0,Running,Missing or physically invalid energy,P02,100.0
+P01-I03,2024-09-29 08:00:00,36.89,-8.0,Running,Missing or physically invalid energy,P01,110.0
+P01-I03,2025-02-26 09:00:00,65.963,,Running,Missing or physically invalid energy,P01,110.0
+P03-I01,2024-07-31 07:00:00,24.352,,Running,Missing or physically invalid energy,P03,95.0
+P01-I05,2024-07-02 06:00:00,6.755,,Running,Missing or physically invalid energy,P01,100.0
+P01-I01,2025-09-01 10:00:00,44.261,-8.0,Running,Missing or physically invalid energy,P01,95.0
+P01-I05,2025-01-09 08:00:00,49.39,-8.0,Running,Missing or physically invalid energy,P01,100.0
+P03-I06,2024-05-14 13:00:00,75.914,-8.0,Running,Missing or physically invalid energy,P03,110.0
+P03-I06,2024-06-26 09:00:00,56.412,,Running,Missing or physically invalid energy,P03,110.0
+P02-I01,2024-12-08 08:00:00,47.3,,Running,Missing or physically invalid energy,P02,95.0
+P01-I02,2024-08-29 08:00:00,28.243,,Running,Missing or physically invalid energy,P01,100.0
+P03-I01,2024-11-30 14:00:00,53.406,-8.0,Running,Missing or physically invalid energy,P03,95.0
+P02-I03,2025-08-06 13:00:00,74.534,,Running,Missing or physically invalid energy,P02,110.0
+P01-I05,2025-06-16 07:00:00,16.105,,Running,Missing or physically invalid energy,P01,100.0
+P02-I02,2024-08-21 17:00:00,17.879,,Running,Missing or physically invalid energy,P02,100.0
+P03-I04,2024-08-18 06:00:00,7.842,,Running,Missing or physically invalid energy,P03,95.0
+P02-I06,2025-03-03 09:00:00,52.332,-8.0,Running,Missing or physically invalid energy,P02,110.0
+P01-I05,2024-05-04 10:00:00,49.491,,Running,Missing or physically invalid energy,P01,100.0
+P01-I03,2025-02-18 13:00:00,79.655,,Running,Missing or physically invalid energy,P01,110.0
+P03-I04,2025-10-15 10:00:00,54.071,-8.0,Running,Missing or physically invalid energy,P03,95.0
+P01-I03,2024-03-04 17:00:00,25.339,,Running,Missing or physically invalid energy,P01,110.0
+P03-I03,2025-01-11 09:00:00,62.786,,Running,Missing or physically invalid energy,P03,110.0
+P03-I04,2024-10-07 07:00:00,28.301,-8.0,Running,Missing or physically invalid energy,P03,95.0
+P01-I01,2025-12-01 07:00:00,23.668,,Running,Missing or physically invalid energy,P01,95.0
+P01-I06,2024-12-25 10:00:00,78.758,,Running,Missing or physically invalid energy,P01,110.0
+P03-I06,2025-06-18 07:00:00,14.963,,Running,Missing or physically invalid energy,P03,110.0
+P03-I05,2024-01-25 14:00:00,53.917,-8.0,Running,Missing or physically invalid energy,P03,100.0
+P03-I05,2024-05-07 13:00:00,58.663,-8.0,Running,Missing or physically invalid energy,P03,100.0
+P03-I06,2025-07-08 07:00:00,15.358,-8.0,Running,Missing or physically invalid energy,P03,110.0
+P01-I01,2024-04-01 10:00:00,46.896,-8.0,Running,Missing or physically invalid energy,P01,95.0
+P02-I04,2024-07-27 13:00:00,52.942,-8.0,Running,Missing or physically invalid energy,P02,95.0
+P02-I01,2024-10-05 16:00:00,42.777,-8.0,Running,Missing or physically invalid energy,P02,95.0
+P01-I01,2024-04-16 10:00:00,78.655,-8.0,Running,Missing or physically invalid energy,P01,95.0
+P03-I01,2025-12-04 07:00:00,30.465,,Running,Missing or physically invalid energy,P03,95.0
+P01-I01,2025-05-22 12:00:00,57.508,-8.0,Running,Missing or physically invalid energy,P01,95.0
+P03-I02,2024-07-20 07:00:00,24.253,-8.0,Running,Missing or physically invalid energy,P03,100.0
+P03-I05,2024-01-29 16:00:00,41.779,,Running,Missing or physically invalid energy,P03,100.0
+P03-I06,2025-04-20 07:00:00,26.126,-8.0,Running,Missing or physically invalid energy,P03,110.0
+P01-I04,2024-04-13 16:00:00,40.411,,Running,Missing or physically invalid energy,P01,95.0
+P03-I03,2025-07-01 14:00:00,45.853,,Running,Missing or physically invalid energy,P03,110.0
+P02-I06,2024-03-02 08:00:00,55.424,,Running,Missing or physically invalid energy,P02,110.0
+P03-I02,2025-10-21 06:00:00,11.184,,Running,Missing or physically invalid energy,P03,100.0
+P02-I06,2025-04-10 11:00:00,60.58,-8.0,Running,Missing or physically invalid energy,P02,110.0
+P03-I02,2024-11-11 11:00:00,66.916,,Running,Missing or physically invalid energy,P03,100.0
+P01-I06,2024-09-29 07:00:00,22.988,,Running,Missing or physically invalid energy,P01,110.0
+P03-I02,2025-09-30 15:00:00,33.475,-8.0,Running,Missing or physically invalid energy,P03,100.0
+P02-I05,2024-07-17 12:00:00,57.972,,Running,Missing or physically invalid energy,P02,100.0
+P01-I02,2025-08-16 09:00:00,44.391,,Running,Missing or physically invalid energy,P01,100.0
+P03-I04,2025-07-27 07:00:00,14.833,-8.0,Running,Missing or physically invalid energy,P03,95.0
+P02-I05,2025-08-16 14:00:00,50.097,,Running,Missing or physically invalid energy,P02,100.0
+P03-I01,2024-11-18 15:00:00,41.473,,Running,Missing or physically invalid energy,P03,95.0
+P03-I01,2025-05-23 15:00:00,51.949,,Running,Missing or physically invalid energy,P03,95.0
+P02-I03,2025-07-25 10:00:00,51.396,,Running,Missing or physically invalid energy,P02,110.0
+P03-I06,2024-05-14 11:00:00,88.446,,Running,Missing or physically invalid energy,P03,110.0
+P01-I02,2024-04-09 12:00:00,69.229,,Running,Missing or physically invalid energy,P01,100.0
+P01-I04,2024-11-20 12:00:00,68.566,,Running,Missing or physically invalid energy,P01,95.0
+P02-I02,2024-06-19 12:00:00,64.839,,Running,Missing or physically invalid energy,P02,100.0
+P01-I01,2024-12-23 15:00:00,48.905,-8.0,Running,Missing or physically invalid energy,P01,95.0
+P03-I03,2024-07-23 11:00:00,49.977,,Running,Missing or physically invalid energy,P03,110.0
+P03-I04,2024-08-09 13:00:00,51.776,-8.0,Running,Missing or physically invalid energy,P03,95.0
+P02-I06,2025-07-21 17:00:00,22.385,,Running,Missing or physically invalid energy,P02,110.0
+P03-I04,2024-02-14 14:00:00,66.135,-8.0,Running,Missing or physically invalid energy,P03,95.0
+P01-I05,2024-05-22 14:00:00,62.641,-8.0,Running,Missing or physically invalid energy,P01,100.0
+P03-I04,2025-06-23 12:00:00,50.938,,Running,Missing or physically invalid energy,P03,95.0
+P02-I03,2024-03-06 07:00:00,30.376,,Running,Missing or physically invalid energy,P02,110.0
+P01-I02,2025-01-26 08:00:00,49.018,,Running,Missing or physically invalid energy,P01,100.0
+P03-I03,2025-09-13 17:00:00,22.351,,Running,Missing or physically invalid energy,P03,110.0
+P02-I04,2025-08-10 09:00:00,39.803,-8.0,Running,Missing or physically invalid energy,P02,95.0
+P02-I06,2024-12-15 09:00:00,55.833,,Running,Missing or physically invalid energy,P02,110.0
+P02-I02,2025-05-16 17:00:00,23.801,,Running,Missing or physically invalid energy,P02,100.0
+P01-I03,2025-02-27 16:00:00,40.942,-8.0,Running,Missing or physically invalid energy,P01,110.0
+P01-I05,2025-06-17 07:00:00,14.044,,Running,Missing or physically invalid energy,P01,100.0
+P03-I06,2024-04-06 08:00:00,48.365,-8.0,Running,Missing or physically invalid energy,P03,110.0
+P02-I02,2025-11-16 13:00:00,90.913,-8.0,Running,Missing or physically invalid energy,P02,100.0
+P03-I01,2024-07-06 17:00:00,21.517,,Running,Missing or physically invalid energy,P03,95.0
+P02-I02,2025-08-26 06:00:00,7.217,,Running,Missing or physically invalid energy,P02,100.0
+P01-I05,2025-02-05 08:00:00,39.809,-8.0,Running,Missing or physically invalid energy,P01,100.0
+P02-I05,2024-03-11 08:00:00,43.775,-8.0,Running,Missing or physically invalid energy,P02,100.0
+P02-I06,2025-09-13 17:00:00,22.973,-8.0,Running,Missing or physically invalid energy,P02,110.0
+P03-I02,2025-11-18 15:00:00,44.631,,Running,Missing or physically invalid energy,P03,100.0
+P03-I02,2025-12-19 14:00:00,80.981,,Running,Missing or physically invalid energy,P03,100.0
+P01-I04,2024-12-17 11:00:00,54.869,,Running,Missing or physically invalid energy,P01,95.0
+P03-I04,2024-01-10 11:00:00,62.815,,Running,Missing or physically invalid energy,P03,95.0
+P03-I01,2025-12-09 15:00:00,48.731,,Running,Missing or physically invalid energy,P03,95.0
+P01-I03,2024-09-11 06:00:00,8.596,,Running,Missing or physically invalid energy,P01,110.0
+P03-I05,2025-08-09 08:00:00,30.887,-8.0,Running,Missing or physically invalid energy,P03,100.0
+P03-I03,2024-12-13 07:00:00,22.197,,Running,Missing or physically invalid energy,P03,110.0
+P03-I06,2025-10-13 06:00:00,9.016,,Running,Missing or physically invalid energy,P03,110.0
+P01-I05,2025-05-24 16:00:00,39.713,,Running,Missing or physically invalid energy,P01,100.0
+P02-I02,2025-10-27 11:00:00,88.229,-8.0,Running,Missing or physically invalid energy,P02,100.0
+P02-I01,2025-05-14 12:00:00,68.635,,Running,Missing or physically invalid energy,P02,95.0
+P02-I01,2025-12-01 13:00:00,64.257,-8.0,Running,Missing or physically invalid energy,P02,95.0
+P02-I01,2025-04-17 15:00:00,57.386,,Running,Missing or physically invalid energy,P02,95.0
+P03-I03,2024-12-01 09:00:00,56.968,-8.0,Running,Missing or physically invalid energy,P03,110.0
+P03-I04,2025-01-13 13:00:00,73.507,,Running,Missing or physically invalid energy,P03,95.0
+P02-I06,2024-01-18 06:00:00,13.198,,Running,Missing or physically invalid energy,P02,110.0
+P01-I04,2025-01-30 16:00:00,40.463,-8.0,Running,Missing or physically invalid energy,P01,95.0
+P02-I03,2024-04-18 12:00:00,83.779,-8.0,Running,Missing or physically invalid energy,P02,110.0
+P03-I02,2025-09-08 08:00:00,28.017,-8.0,Running,Missing or physically invalid energy,P03,100.0
+P01-I04,2024-09-11 08:00:00,33.161,-8.0,Running,Missing or physically invalid energy,P01,95.0
+P01-I05,2024-04-22 10:00:00,61.101,,Running,Missing or physically invalid energy,P01,100.0
+P01-I02,2024-12-16 15:00:00,49.408,-8.0,Running,Missing or physically invalid energy,P01,100.0
+P01-I05,2024-01-31 07:00:00,30.51,-8.0,Running,Missing or physically invalid energy,P01,100.0
+P03-I04,2024-10-02 16:00:00,42.805,,Running,Missing or physically invalid energy,P03,95.0
+P02-I04,2024-12-26 14:00:00,59.092,,Running,Missing or physically invalid energy,P02,95.0
+P01-I02,2024-12-18 08:00:00,35.643,,Running,Missing or physically invalid energy,P01,100.0
+P01-I01,2024-08-15 13:00:00,44.576,,Running,Missing or physically invalid energy,P01,95.0
+P01-I06,2025-04-15 13:00:00,67.768,-8.0,Running,Missing or physically invalid energy,P01,110.0
+P01-I04,2024-04-05 09:00:00,43.886,,Running,Missing or physically invalid energy,P01,95.0
+P01-I05,2024-01-15 07:00:00,26.543,,Running,Missing or physically invalid energy,P01,100.0
+P03-I04,2025-12-29 07:00:00,21.598,-8.0,Running,Missing or physically invalid energy,P03,95.0
+P03-I02,2025-10-06 07:00:00,32.934,,Running,Missing or physically invalid energy,P03,100.0
+P01-I05,2025-12-31 14:00:00,67.44,-8.0,Running,Missing or physically invalid energy,P01,100.0
+P02-I02,2024-12-24 12:00:00,67.472,-8.0,Running,Missing or physically invalid energy,P02,100.0
+P01-I03,2024-01-18 06:00:00,9.389,,Running,Missing or physically invalid energy,P01,110.0
+P01-I06,2024-04-18 06:00:00,9.286,,Running,Missing or physically invalid energy,P01,110.0
+P01-I06,2024-04-02 13:00:00,65.172,,Running,Missing or physically invalid energy,P01,110.0
+P02-I05,2025-04-20 12:00:00,85.958,,Running,Missing or physically invalid energy,P02,100.0
+P03-I02,2025-09-16 12:00:00,48.842,,Running,Missing or physically invalid energy,P03,100.0
+P03-I03,2025-05-06 13:00:00,80.109,-8.0,Running,Missing or physically invalid energy,P03,110.0
+P03-I02,2025-12-05 16:00:00,51.757,-8.0,Running,Missing or physically invalid energy,P03,100.0
+P01-I04,2024-09-26 08:00:00,36.358,,Running,Missing or physically invalid energy,P01,95.0
+P02-I03,2024-10-19 11:00:00,74.167,-8.0,Running,Missing or physically invalid energy,P02,110.0
+P01-I04,2025-01-16 14:00:00,58.345,,Running,Missing or physically invalid energy,P01,95.0
+P01-I05,2025-09-28 14:00:00,38.258,,Running,Missing or physically invalid energy,P01,100.0
+P03-I03,2025-06-09 16:00:00,31.676,,Running,Missing or physically invalid energy,P03,110.0
+P01-I02,2024-05-09 16:00:00,30.429,,Running,Missing or physically invalid energy,P01,100.0
+P03-I03,2025-05-27 07:00:00,25.227,-8.0,Running,Missing or physically invalid energy,P03,110.0
+P03-I04,2024-05-11 14:00:00,62.596,,Running,Missing or physically invalid energy,P03,95.0
+P01-I06,2025-12-16 12:00:00,70.083,,Running,Missing or physically invalid energy,P01,110.0
+P03-I05,2024-01-22 08:00:00,51.971,,Running,Missing or physically invalid energy,P03,100.0
+P02-I06,2025-08-01 14:00:00,59.438,-8.0,Running,Missing or physically invalid energy,P02,110.0
+P02-I03,2024-11-03 10:00:00,61.721,,Running,Missing or physically invalid energy,P02,110.0
+P03-I01,2024-05-30 08:00:00,35.392,,Running,Missing or physically invalid energy,P03,95.0
+P03-I01,2025-01-24 14:00:00,65.971,-8.0,Running,Missing or physically invalid energy,P03,95.0
+P01-I04,2024-03-24 16:00:00,32.307,-8.0,Running,Missing or physically invalid energy,P01,95.0
+P01-I05,2024-02-14 12:00:00,62.266,-8.0,Running,Missing or physically invalid energy,P01,100.0
+P01-I01,2025-07-07 15:00:00,39.078,,Running,Missing or physically invalid energy,P01,95.0
+P03-I01,2024-03-14 10:00:00,61.493,-8.0,Running,Missing or physically invalid energy,P03,95.0
+P02-I04,2025-07-05 13:00:00,41.888,-8.0,Running,Missing or physically invalid energy,P02,95.0
+P01-I01,2025-05-04 08:00:00,43.044,,Running,Missing or physically invalid energy,P01,95.0
+P01-I03,2025-05-24 17:00:00,27.565,-8.0,Running,Missing or physically invalid energy,P01,110.0
+P03-I03,2024-01-07 13:00:00,68.685,-8.0,Running,Missing or physically invalid energy,P03,110.0
+P01-I03,2025-06-29 13:00:00,56.204,,Running,Missing or physically invalid energy,P01,110.0
+P03-I02,2024-10-26 16:00:00,40.039,,Running,Missing or physically invalid energy,P03,100.0
+P01-I06,2024-01-18 11:00:00,66.607,,Running,Missing or physically invalid energy,P01,110.0
+P01-I04,2024-08-21 11:00:00,51.724,,Running,Missing or physically invalid energy,P01,95.0
+P02-I02,2025-04-18 09:00:00,64.903,-8.0,Running,Missing or physically invalid energy,P02,100.0
+P02-I04,2024-02-19 08:00:00,46.928,,Running,Missing or physically invalid energy,P02,95.0
+P03-I03,2024-03-14 13:00:00,90.727,,Running,Missing or physically invalid energy,P03,110.0
+P02-I03,2024-06-02 08:00:00,35.414,-8.0,Running,Missing or physically invalid energy,P02,110.0
+P02-I05,2024-01-26 11:00:00,64.884,-8.0,Running,Missing or physically invalid energy,P02,100.0
+P03-I03,2024-10-20 16:00:00,41.545,-8.0,Running,Missing or physically invalid energy,P03,110.0
+P02-I03,2025-10-24 12:00:00,100.001,-8.0,Running,Missing or physically invalid energy,P02,110.0
+P02-I02,2024-09-26 11:00:00,58.416,-8.0,Running,Missing or physically invalid energy,P02,100.0
+P02-I03,2024-06-21 14:00:00,56.251,,Running,Missing or physically invalid energy,P02,110.0
+P03-I04,2024-05-16 09:00:00,45.791,-8.0,Running,Missing or physically invalid energy,P03,95.0
+P03-I02,2025-12-03 16:00:00,33.725,-8.0,Running,Missing or physically invalid energy,P03,100.0
+P02-I06,2025-04-27 13:00:00,84.262,-8.0,Running,Missing or physically invalid energy,P02,110.0
+P01-I05,2025-03-04 17:00:00,26.887,-8.0,Running,Missing or physically invalid energy,P01,100.0
+P02-I03,2025-09-03 16:00:00,36.907,,Running,Missing or physically invalid energy,P02,110.0
+P02-I01,2025-06-11 08:00:00,28.879,,Running,Missing or physically invalid energy,P02,95.0
+P01-I04,2025-04-22 14:00:00,43.618,,Running,Missing or physically invalid energy,P01,95.0
+P01-I01,2025-10-04 16:00:00,34.16,-8.0,Running,Missing or physically invalid energy,P01,95.0
+P03-I06,2025-06-29 11:00:00,46.633,,Running,Missing or physically invalid energy,P03,110.0
+P03-I06,2024-03-08 10:00:00,70.554,-8.0,Running,Missing or physically invalid energy,P03,110.0
+P01-I05,2024-01-18 11:00:00,59.856,-8.0,Running,Missing or physically invalid energy,P01,100.0
+P03-I04,2025-08-24 09:00:00,37.419,,Running,Missing or physically invalid energy,P03,95.0
+P01-I05,2025-06-30 10:00:00,40.427,,Running,Missing or physically invalid energy,P01,100.0
+P02-I03,2025-12-03 07:00:00,31.262,,Running,Missing or physically invalid energy,P02,110.0
+P01-I06,2025-10-16 14:00:00,56.117,-8.0,Running,Missing or physically invalid energy,P01,110.0
+P02-I02,2024-07-17 13:00:00,46.185,,Running,Missing or physically invalid energy,P02,100.0
+P03-I04,2024-01-17 16:00:00,40.987,-8.0,Running,Missing or physically invalid energy,P03,95.0
+P01-I03,2024-11-21 15:00:00,70.206,-8.0,Running,Missing or physically invalid energy,P01,110.0
+P01-I01,2025-12-20 10:00:00,57.505,,Running,Missing or physically invalid energy,P01,95.0
+P02-I03,2024-06-24 10:00:00,63.671,-8.0,Running,Missing or physically invalid energy,P02,110.0
+P03-I06,2025-09-27 09:00:00,49.663,,Running,Missing or physically invalid energy,P03,110.0
+P01-I05,2024-06-12 15:00:00,46.149,-8.0,Running,Missing or physically invalid energy,P01,100.0
+P02-I05,2024-08-06 06:00:00,7.987,-8.0,Running,Missing or physically invalid energy,P02,100.0
+P01-I02,2025-01-15 12:00:00,87.601,,Running,Missing or physically invalid energy,P01,100.0
+P01-I03,2025-06-20 07:00:00,18.825,,Running,Missing or physically invalid energy,P01,110.0
+P02-I05,2024-08-24 17:00:00,23.127,,Running,Missing or physically invalid energy,P02,100.0
+P02-I02,2024-04-24 17:00:00,26.024,,Running,Missing or physically invalid energy,P02,100.0
+P01-I03,2024-07-28 14:00:00,40.685,-8.0,Running,Missing or physically invalid energy,P01,110.0
+P01-I04,2024-06-28 15:00:00,29.27,-8.0,Running,Missing or physically invalid energy,P01,95.0
+P03-I03,2025-09-18 07:00:00,23.416,-8.0,Running,Missing or physically invalid energy,P03,110.0
+P01-I04,2024-10-17 16:00:00,32.155,-8.0,Running,Missing or physically invalid energy,P01,95.0
+P02-I03,2024-01-04 16:00:00,61.43,,Running,Missing or physically invalid energy,P02,110.0
+P02-I02,2024-11-13 10:00:00,67.382,,Running,Missing or physically invalid energy,P02,100.0
+P01-I02,2024-03-10 09:00:00,60.294,-8.0,Running,Missing or physically invalid energy,P01,100.0
+P03-I05,2025-03-12 12:00:00,85.837,,Running,Missing or physically invalid energy,P03,100.0
+P03-I01,2025-10-25 15:00:00,46.836,-8.0,Running,Missing or physically invalid energy,P03,95.0
+P02-I01,2025-08-06 07:00:00,21.422,,Running,Missing or physically invalid energy,P02,95.0
+P03-I02,2025-06-08 08:00:00,33.807,,Running,Missing or physically invalid energy,P03,100.0
+P03-I05,2024-06-29 12:00:00,59.186,-8.0,Running,Missing or physically invalid energy,P03,100.0
+P02-I01,2025-06-28 06:00:00,6.416,,Running,Missing or physically invalid energy,P02,95.0
+P01-I03,2025-03-29 17:00:00,27.184,,Running,Missing or physically invalid energy,P01,110.0
+P02-I02,2024-03-01 07:00:00,24.5,,Running,Missing or physically invalid energy,P02,100.0
+P01-I01,2025-08-17 15:00:00,36.668,,Running,Missing or physically invalid energy,P01,95.0
+P01-I06,2024-05-23 09:00:00,56.155,-8.0,Running,Missing or physically invalid energy,P01,110.0
+P03-I04,2024-10-26 13:00:00,57.559,-8.0,Running,Missing or physically invalid energy,P03,95.0
+P01-I02,2025-05-16 17:00:00,29.465,-8.0,Running,Missing or physically invalid energy,P01,100.0
+P02-I05,2024-02-15 15:00:00,68.317,,Running,Missing or physically invalid energy,P02,100.0
+P01-I05,2024-10-26 17:00:00,30.893,,Running,Missing or physically invalid energy,P01,100.0
+P02-I06,2025-07-24 12:00:00,56.274,,Running,Missing or physically invalid energy,P02,110.0
+P02-I05,2024-03-11 12:00:00,76.218,,Running,Missing or physically invalid energy,P02,100.0
+P01-I03,2025-08-11 06:00:00,6.374,,Running,Missing or physically invalid energy,P01,110.0
+P03-I01,2024-02-11 16:00:00,33.852,-8.0,Running,Missing or physically invalid energy,P03,95.0
+P03-I05,2024-10-21 10:00:00,65.737,-8.0,Running,Missing or physically invalid energy,P03,100.0
+P02-I01,2024-12-14 09:00:00,62.105,,Running,Missing or physically invalid energy,P02,95.0
+P02-I02,2024-11-07 14:00:00,71.853,-8.0,Running,Missing or physically invalid energy,P02,100.0
+P01-I02,2025-07-29 15:00:00,34.089,,Running,Missing or physically invalid energy,P01,100.0
+P03-I01,2025-07-26 08:00:00,28.944,,Running,Missing or physically invalid energy,P03,95.0
+P03-I01,2025-07-16 07:00:00,18.451,-8.0,Running,Missing or physically invalid energy,P03,95.0
+P03-I03,2025-11-17 11:00:00,68.235,-8.0,Running,Missing or physically invalid energy,P03,110.0
+P01-I05,2025-11-19 08:00:00,34.605,,Running,Missing or physically invalid energy,P01,100.0
+P02-I02,2025-05-02 16:00:00,45.294,-8.0,Running,Missing or physically invalid energy,P02,100.0
+P01-I01,2025-10-21 09:00:00,61.317,,Running,Missing or physically invalid energy,P01,95.0
+P01-I01,2024-07-18 06:00:00,7.284,-8.0,Running,Missing or physically invalid energy,P01,95.0
+P03-I04,2024-05-05 12:00:00,66.963,,Running,Missing or physically invalid energy,P03,95.0
+P02-I05,2025-01-24 11:00:00,93.762,,Running,Missing or physically invalid energy,P02,100.0
+P01-I04,2024-01-08 14:00:00,74.856,,Running,Missing or physically invalid energy,P01,95.0
+P03-I01,2025-07-30 09:00:00,53.787,,Running,Missing or physically invalid energy,P03,95.0

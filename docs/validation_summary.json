@@ -1,0 +1,12 @@
+{
+  "inverters": 18,
+  "telemetry_rows": 157516,
+  "expected_interval_rows": 157896,
+  "total_ac_mwh": 6873.116,
+  "matched_expected_mwh": 7224.084,
+  "performance_index_pct": 95.053,
+  "weather_coverage_pct": 99.886,
+  "weather_matched_daylight_offline_pct": 0.576,
+  "work_orders": 177,
+  "telemetry_coverage_pct": 99.759
+}

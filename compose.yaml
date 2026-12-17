@@ -1,0 +1,38 @@
+services:
+  db:
+    image: postgres:17
+    working_dir: /
+    environment:
+      POSTGRES_USER: solar
+      POSTGRES_DB: solar
+      POSTGRES_PASSWORD: ${SOLAR_DB_PASSWORD:?Set SOLAR_DB_PASSWORD in .env}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./sql/01_schema.sql:/docker-entrypoint-initdb.d/01_schema.sql:ro
+      - ./sql/02_load.sql:/docker-entrypoint-initdb.d/02_load.sql:ro
+      - ./data/cleaned:/data/cleaned:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U solar -d solar"]
+      interval: 5s
+      timeout: 5s
+      retries: 25
+  dashboard:
+    build: .
+    environment:
+      DATABASE_URL: postgresql://solar:${SOLAR_DB_PASSWORD}@db:5432/solar
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:8000:8000"
+  n8n:
+    image: n8nio/n8n:stable
+    environment:
+      GENERIC_TIMEZONE: Asia/Kolkata
+    ports:
+      - "127.0.0.1:5678:5678"
+    volumes:
+      - n8n_data:/home/node/.n8n
+volumes:
+  postgres_data:
+  n8n_data:

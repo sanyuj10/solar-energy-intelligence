@@ -1,0 +1,73 @@
+﻿stage,table,column,logical_type,key_role,description
+raw,generation_hourly,inverter_id,Text,Primary key component,Fictional unique inverter identifier; foreign key from facts.
+raw,generation_hourly,timestamp,DateTime,Primary key component,Local-clock start of one-hour sampled interval (no timezone offset).
+raw,generation_hourly,dc_energy_kwh,Number,,Measured simulated DC interval energy in kWh.
+raw,generation_hourly,ac_energy_kwh,Number,,Measured simulated AC interval energy in kWh.
+raw,generation_hourly,status,Text,,"Running, Offline or Derated."
+raw,inverters,inverter_id,Text,Primary key component,Fictional unique inverter identifier; foreign key from facts.
+raw,inverters,plant_id,Text,,Fictional plant identifier.
+raw,inverters,plant_name,Text,,Fictional plant name.
+raw,inverters,state,Text,,Indian state of plant.
+raw,inverters,rated_capacity_kw,Number,,Nominal inverter AC power rating in kW.
+raw,inverters,model,Text,,Fictional inverter model.
+raw,inverters,commission_date,Date,,Commissioning date.
+raw,maintenance_events,event_id,Text,Primary key component,Unique fictional work order identifier.
+raw,maintenance_events,inverter_id,Text,,Fictional unique inverter identifier; foreign key from facts.
+raw,maintenance_events,opened_at,DateTime,,Work order opening timestamp.
+raw,maintenance_events,closed_at,DateTime,,Work order closing timestamp.
+raw,maintenance_events,cause,Text,,Recorded simulated operational cause.
+raw,maintenance_events,work_order_status,Text,,Work-order lifecycle status (Completed).
+raw,maintenance_events,maintenance_cost_inr,Number,,Simulated work-order cost in INR.
+raw,weather_hourly,plant_id,Text,Primary key component,Fictional plant identifier.
+raw,weather_hourly,timestamp,DateTime,Primary key component,Local-clock start of one-hour sampled interval (no timezone offset).
+raw,weather_hourly,irradiance_w_m2,Number,,Solar irradiance in watts per square meter.
+raw,weather_hourly,ambient_temp_c,Number,,Ambient temperature in degrees Celsius.
+raw,weather_hourly,module_temp_c,Number,,Module temperature in degrees Celsius.
+cleaned,dim_date,date,Date,Primary key component,Calendar date / relationship key.
+cleaned,dim_date,year,Number,,Calendar year.
+cleaned,dim_date,month_number,Number,,"Month sequence, 1–12."
+cleaned,dim_date,month_name,Text,,Abbreviated month label.
+cleaned,dim_date,year_month,Text,,Chronological month key (YYYY-MM).
+cleaned,dim_date,quarter,Text,,Calendar quarter label.
+cleaned,dim_date,weekday,Text,,Day of week.
+cleaned,dim_inverter,inverter_id,Text,Primary key component,Fictional unique inverter identifier; foreign key from facts.
+cleaned,dim_inverter,plant_id,Text,,Fictional plant identifier.
+cleaned,dim_inverter,plant_name,Text,,Fictional plant name.
+cleaned,dim_inverter,state,Text,,Indian state of plant.
+cleaned,dim_inverter,rated_capacity_kw,Number,,Nominal inverter AC power rating in kW.
+cleaned,dim_inverter,model,Text,,Fictional inverter model.
+cleaned,dim_inverter,commission_date,Date,,Commissioning date.
+cleaned,fact_generation,inverter_id,Text,Primary key component,Fictional unique inverter identifier; foreign key from facts.
+cleaned,fact_generation,timestamp,DateTime,Primary key component,Local-clock start of one-hour sampled interval (no timezone offset).
+cleaned,fact_generation,date,Date,Foreign key,Calendar date / relationship key.
+cleaned,fact_generation,hour,Number,,Interval start hour (6–17).
+cleaned,fact_generation,interval_hours,Number,,"Interval length, one hour."
+cleaned,fact_generation,status,Text,,"Running, Offline or Derated."
+cleaned,fact_generation,dc_energy_kwh,Number,,Measured simulated DC interval energy in kWh.
+cleaned,fact_generation,ac_energy_kwh,Number,,Measured simulated AC interval energy in kWh.
+cleaned,fact_generation,weather_matched,Number,,"1 if validated plant-hour weather was joined, else 0."
+cleaned,fact_generation,irradiance_w_m2,Number,,Solar irradiance in watts per square meter.
+cleaned,fact_generation,ambient_temp_c,Number,,Ambient temperature in degrees Celsius.
+cleaned,fact_generation,module_temp_c,Number,,Module temperature in degrees Celsius.
+cleaned,fact_generation,module_temp_imputed,Number,,"1 if module temperature estimated, 0 if observed, null if weather missing."
+cleaned,fact_generation,expected_ac_kwh,Number,,Simulated weather-adjusted expected AC interval energy in kWh; null if weather missing.
+cleaned,fact_generation,matched_ac_kwh,Number,,Observed AC kWh only where weather is available.
+cleaned,fact_generation,shortfall_kwh,Number,,"Positive interval gap max(expected AC − matched actual AC, 0), kWh."
+cleaned,fact_generation,daylight_eligible,Number,,"1 for matched irradiance >=100 W/m², 0 otherwise, null if weather missing."
+cleaned,fact_generation,offline_daylight_hours,Number,,"1 if offline and eligible daylight hour, else 0, null if weather missing."
+cleaned,fact_generation,low_performance_flag,Number,,1 when expected >=10 kWh and actual <75% expected; null if missing weather.
+cleaned,fact_maintenance,event_id,Text,Primary key component,Unique fictional work order identifier.
+cleaned,fact_maintenance,inverter_id,Text,Foreign key,Fictional unique inverter identifier; foreign key from facts.
+cleaned,fact_maintenance,opened_at,DateTime,,Work order opening timestamp.
+cleaned,fact_maintenance,closed_at,DateTime,,Work order closing timestamp.
+cleaned,fact_maintenance,cause,Text,,Recorded simulated operational cause.
+cleaned,fact_maintenance,work_order_status,Text,,Work-order lifecycle status (Completed).
+cleaned,fact_maintenance,maintenance_cost_inr,Number,,Simulated work-order cost in INR.
+cleaned,fact_maintenance,opened_date,Date,Foreign key,Date derived from opened_at.
+cleaned,fact_maintenance,resolution_hours,Number,,Elapsed calendar hours between opening and closing.
+cleaned,weather_hourly,plant_id,Text,Primary key component,Fictional plant identifier.
+cleaned,weather_hourly,timestamp,DateTime,Primary key component,Local-clock start of one-hour sampled interval (no timezone offset).
+cleaned,weather_hourly,irradiance_w_m2,Number,,Solar irradiance in watts per square meter.
+cleaned,weather_hourly,ambient_temp_c,Number,,Ambient temperature in degrees Celsius.
+cleaned,weather_hourly,module_temp_c,Number,,Module temperature in degrees Celsius.
+cleaned,weather_hourly,module_temp_imputed,Number,,"1 if module temperature estimated, 0 if observed, null if weather missing."

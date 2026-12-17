@@ -1,0 +1,5 @@
+cause,work_orders,avg_resolution_hours,total_cost_inr
+Inverter fault,68,11.0,1087970.15
+Scheduled service,38,12.2,560693.92
+Grid interruption,37,12.4,509036.62
+Soiling,34,10.8,483673.68

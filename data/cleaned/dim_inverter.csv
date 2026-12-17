@@ -1,0 +1,19 @@
+inverter_id,plant_id,plant_name,state,rated_capacity_kw,model,commission_date
+P01-I01,P01,Vidarbha Solar,Maharashtra,95,Sungate B,2022-04-01
+P01-I02,P01,Vidarbha Solar,Maharashtra,100,Sungate A,2023-04-01
+P01-I03,P01,Vidarbha Solar,Maharashtra,110,Sungate B,2021-04-01
+P01-I04,P01,Vidarbha Solar,Maharashtra,95,Sungate A,2022-04-01
+P01-I05,P01,Vidarbha Solar,Maharashtra,100,Sungate B,2023-04-01
+P01-I06,P01,Vidarbha Solar,Maharashtra,110,Sungate A,2021-04-01
+P02-I01,P02,Kutch Solar,Gujarat,95,Sungate B,2022-04-01
+P02-I02,P02,Kutch Solar,Gujarat,100,Sungate A,2023-04-01
+P02-I03,P02,Kutch Solar,Gujarat,110,Sungate B,2021-04-01
+P02-I04,P02,Kutch Solar,Gujarat,95,Sungate A,2022-04-01
+P02-I05,P02,Kutch Solar,Gujarat,100,Sungate B,2023-04-01
+P02-I06,P02,Kutch Solar,Gujarat,110,Sungate A,2021-04-01
+P03-I01,P03,Deccan Solar,Karnataka,95,Sungate B,2022-04-01
+P03-I02,P03,Deccan Solar,Karnataka,100,Sungate A,2023-04-01
+P03-I03,P03,Deccan Solar,Karnataka,110,Sungate B,2021-04-01
+P03-I04,P03,Deccan Solar,Karnataka,95,Sungate A,2022-04-01
+P03-I05,P03,Deccan Solar,Karnataka,100,Sungate B,2023-04-01
+P03-I06,P03,Deccan Solar,Karnataka,110,Sungate A,2021-04-01

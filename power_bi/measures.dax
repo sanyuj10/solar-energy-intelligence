@@ -1,0 +1,49 @@
+// Copy one complete measure at a time into Modeling > New measure.
+// For readability, group into a display folder or the relevant fact table.
+
+
+AC Generation MWh = DIVIDE(SUM(fact_generation[ac_energy_kwh]), 1000)
+
+DC Generation MWh = DIVIDE(SUM(fact_generation[dc_energy_kwh]), 1000)
+
+Matched AC MWh = DIVIDE(SUM(fact_generation[matched_ac_kwh]), 1000)
+
+Expected AC MWh = DIVIDE(SUM(fact_generation[expected_ac_kwh]), 1000)
+
+Performance Index = DIVIDE([Matched AC MWh], [Expected AC MWh])
+
+Conversion Efficiency = DIVIDE([AC Generation MWh], [DC Generation MWh])
+
+Net Shortfall MWh = [Expected AC MWh] - [Matched AC MWh]
+
+Gross Shortfall MWh = DIVIDE(SUM(fact_generation[shortfall_kwh]), 1000)
+
+Weather Coverage = DIVIDE(SUM(fact_generation[weather_matched]), COUNTROWS(fact_generation))
+
+Observed Intervals = COUNTROWS(fact_generation)
+
+Scheduled Sample Intervals = COUNTROWS(dim_date) * COUNTROWS(dim_inverter) * 12
+
+Telemetry Coverage = DIVIDE([Observed Intervals], [Scheduled Sample Intervals])
+
+Offline Daylight Share = DIVIDE(SUM(fact_generation[offline_daylight_hours]), SUM(fact_generation[daylight_eligible]))
+
+Offline Daylight Hours = SUM(fact_generation[offline_daylight_hours])
+
+Low Performance Intervals = SUM(fact_generation[low_performance_flag])
+
+Installed Capacity MW = DIVIDE(SUM(dim_inverter[rated_capacity_kw]), 1000)
+
+Work Orders = COUNTROWS(fact_maintenance)
+
+Maintenance Cost INR = SUM(fact_maintenance[maintenance_cost_inr])
+
+Mean Resolution Hours = AVERAGE(fact_maintenance[resolution_hours])
+
+Mean Irradiance = AVERAGE(fact_generation[irradiance_w_m2])
+
+Mean Module Temperature = AVERAGE(fact_generation[module_temp_c])
+
+AC Generation Previous Year = CALCULATE([AC Generation MWh], DATEADD(dim_date[date], -1, YEAR))
+
+AC Generation YoY = DIVIDE([AC Generation MWh] - [AC Generation Previous Year], [AC Generation Previous Year])

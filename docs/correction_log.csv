@@ -1,0 +1,5 @@
+table,field,rule,affected_rows
+weather_hourly,module_temp_c,Estimate ambient + 0.028 × irradiance; retain flag,90
+generation_hourly,status,Trim and map approved category values,70
+generation_hourly,weather_matched,Retain valid energy; flag missing weather and exclude from expected comparison,179
+maintenance_events,cause,Trim and map approved category values,4

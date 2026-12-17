@@ -1,0 +1,46 @@
+.inverter-diagnostics { margin-top: 27px; }
+.inverter-diagnostics > h2 { font-size: 1.44rem; }
+.inverter-diagnostics h3 { font-size: 1.12rem; margin: 0; letter-spacing: -.02em; }
+.loss-layout { display: grid; grid-template-columns: minmax(250px, .8fr) minmax(0, 1.6fr); gap: 18px; }
+.loss-ranking {
+  display: grid; gap: 8px; list-style: none; padding: 3px 4px 3px 3px; margin: 0;
+  max-height: 480px; overflow: auto;
+}
+.loss-ranking button {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 6px;
+  width: 100%; text-align: left;
+}
+.loss-ranking button[aria-pressed="true"] {
+  background: var(--surface-accent); border-color: var(--accent);
+}
+.loss-identity { display: grid; gap: 2px; }
+.loss-identity small { color: var(--muted); font-weight: 400; }
+.loss-amount { color: var(--muted); font-size: .82rem; }
+.loss-track { grid-column: span 2; height: 6px; border-radius: 8px; background: var(--line); }
+.loss-track > span { display: block; height: 100%; border-radius: inherit; background: var(--chart-secondary); }
+.loss-legend {
+  display: flex; flex-wrap: wrap; gap: 8px 14px; font-size: .78rem; color: var(--muted);
+  list-style: none; padding: 0; margin: 0;
+}
+.loss-legend li { display: flex; align-items: center; gap: 5px; }
+.loss-swatch { display: inline-block; width: 14px; height: 14px; border-radius: 4px; background: var(--surface-raised); border: 1px solid var(--line); }
+.loss-gradient { width: 27px; background: linear-gradient(90deg, var(--surface-warm), var(--chart-secondary)); }
+.heatmap-scroll { max-height: 480px; }
+.loss-grid { min-width: 620px; }
+.loss-grid th, .loss-grid td { padding: 4px; text-align: center; border-bottom: 0; }
+.loss-grid th { font-size: .72rem; font-weight: 650; white-space: nowrap; }
+.loss-grid thead th { position: sticky; top: 0; z-index: 1; }
+.loss-grid tbody th { position: sticky; left: 0; padding: 4px 8px; text-align: left; }
+.loss-cell { display: block; height: 19px; border-radius: 4px; background: var(--surface-raised); }
+.loss-cell[style] { background: color-mix(in srgb, var(--chart-secondary) var(--loss-level), var(--surface-warm)); }
+.loss-missing {
+  background: repeating-linear-gradient(135deg, var(--line) 0 2px, var(--surface) 2px 5px);
+}
+.loss-sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip-path: inset(50%); white-space: nowrap;
+}
+@media (max-width: 900px) {
+  .loss-layout { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .loss-ranking { max-height: 280px; }
+}

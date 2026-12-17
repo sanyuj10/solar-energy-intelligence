@@ -1,0 +1,2 @@
+interval_rows,ac_mwh,expected_mwh,performance_pct,conversion_pct,offline_daylight_pct,weather_coverage_pct
+157516,6873.116,7224.084,95.053,96.299,0.576,99.886
