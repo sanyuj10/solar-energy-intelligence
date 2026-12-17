@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from 'react';
+import { fetchDashboardData } from './dashboardData';
 import './inverterDiagnostics.css';
 
 function Heatmap({ heatmap, format, formatDate, onMonthChange }) {
@@ -52,11 +53,7 @@ export default function InverterDiagnostics({ filters, format, formatDate }) {
 
   useEffect(() => {
     const controller = new AbortController();
-    fetch('/api/inverter-diagnostics?' + request, { signal: controller.signal })
-      .then(async (response) => {
-        if (!response.ok) throw new Error('Could not load inverter diagnostics.');
-        return response.json();
-      })
+    fetchDashboardData('inverter-diagnostics', request, controller.signal)
       .then((data) => {
         if (!controller.signal.aborted) setResult({ request, scope, data });
       })

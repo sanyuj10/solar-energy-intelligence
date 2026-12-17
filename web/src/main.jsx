@@ -1,4 +1,5 @@
 import React, { useEffect, useLayoutEffect, useState } from 'react';
+import { fetchDashboardData } from './dashboardData';
 import { createRoot } from 'react-dom/client';
 import { ResponsiveContainer, ComposedChart, Area, Line, XAxis, YAxis, CartesianGrid, Legend, Tooltip } from 'recharts';
 import MonthlyCharts from './MonthlyCharts';
@@ -54,20 +55,14 @@ function Dashboard() {
     const query = new URLSearchParams(Object.entries(filters).filter(([, value]) => value));
     setLoading(true);
     setError('');
-    fetch('/api/dashboard?' + query, { signal: controller.signal })
-      .then(async (response) => {
-        if (!response.ok) {
-          const body = await response.json().catch(() => ({}));
-          throw new Error(typeof body.detail === 'string' ? body.detail : 'Could not load dashboard data.');
-        }
-        return response.json();
-      })
+    fetchDashboardData('dashboard', query, controller.signal)
       .then((result) => {
+        if (controller.signal.aborted) return;
         setData(result);
         setLoading(false);
       })
       .catch((failure) => {
-        if (failure.name !== 'AbortError') {
+        if (!controller.signal.aborted && failure.name !== 'AbortError') {
           setError(failure.message);
           setLoading(false);
         }
